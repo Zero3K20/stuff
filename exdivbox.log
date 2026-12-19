@@ -1,0 +1,203 @@
+ExdiVBox [13080] Legacy QueryInterface {47486F67-6461-6C65-5844-495352435201} : 0x00000000
+ExdiVBox [13080] Legacy QueryInterface {00000003-0000-0000-C000-000000000046} : 0x80004002
+ExdiVBox [13080] Legacy QueryInterface {0000001B-0000-0000-C000-000000000046} : 0x80004002
+ExdiVBox [13080] Legacy QueryInterface {00000000-0000-0000-C000-000000000046} : 0x00000000
+ExdiVBox [13080] Legacy QueryInterface {00000018-0000-0000-C000-000000000046} : 0x80004002
+ExdiVBox [13080] Legacy QueryInterface {00000019-0000-0000-C000-000000000046} : 0x80004002
+ExdiVBox [13080] Legacy QueryInterface {4C1E39E1-E3E3-4296-AA86-EC938D896E92} : 0x80004002
+ExdiVBox [13080] Legacy QueryInterface {47486F67-6461-6C65-5844-495352435201} : 0x00000000
+ExdiVBox [13080] Legacy QueryInterface {47486F67-6461-6C65-5844-495352435201} : 0x00000000
+ExdiVBox [13080] Legacy QueryInterface {1C733A30-2A1C-11CE-ADE5-00AA0044773D} : 0x80004002
+ExdiVBox [13080] IeXdiServer::GetTargetInfo entered : 0x00000000
+ExdiVBox [13080] qSupported: qXfer:features:read+;vContSupported+ : 0x00000000
+ExdiVBox [13080] Stop: T05thread:01; : 0x00000000
+ExdiVBox [13080] Parsed target.xml register count=32 : 0x00000000
+ExdiVBox [13080] g packet hex digits=96 : 0x00000000
+ExdiVBox [13080] GDB target registers: eax/32#0=0xffdff67c ebx/32#1=0xffdff000 ecx/32#2=0xffdffec0 edx/32#3=0x80010031 esi/32#4=0x8089fd80 edi/32#5=0x89cce328 ebp/32#6=0x808a0000 esp/32#7=0x8089d604 eip/32#8=0x80a76552 eflags/32#9=0x202 cs/32#10=0x8 ss/32#11=0x10 ds/32#12 es/32#13 fs/32#14 gs/32#15 st0/80#16 st1/80#17 st2/80#18 st3/80#19 st4/80#20 st5/80#21 st6/80#22 st7/80#23 fctrl/32#24 fstat/32#25 ftag/32#26 fop/32#27 fioff/32#28 fiseg/32#29 fooff/32#30 foseg/32#31 : 0x00000000
+ExdiVBox [13080] GDB attached; halted inspection only : 0x00000000
+ExdiVBox [13080] GetTargetInfo values: ProcessorFamily=0 dbc={0,0,0,0,0,0,0,0,0,0} TargetName=VirtualBox x86 guest ProbeName=ExdiVBox legacy GDB-RSP : 0x00000000
+ExdiVBox [13080] IeXdiServer::GetTargetInfo completed : 0x00000000
+ExdiVBox [13080] Legacy QueryInterface {4795B125-6CDE-4E76-B8D3-D5ED69ECE739} : 0x80004002
+ExdiVBox [13080] Legacy QueryInterface {353BA159-FF30-4AF9-86AE-393809FEF440} : 0x80004002
+ExdiVBox [13080] Legacy QueryInterface {47486F67-6461-6C65-5844-495358383643} : 0x00000000
+ExdiVBox [13080] Legacy QueryInterface {47486F67-6461-6C65-5844-495358383643} : 0x00000000
+ExdiVBox [13080] Legacy Ioctl called: input=4 outputCapacity=12 : 0x00000000
+ExdiVBox [13080] Ioctl request DWORD=0x00008665 : 0x00000000
+ExdiVBox [13080] Ioctl 0x8665 accepted experimentally: returnedBytes=0; output remains zero-filled : 0x00000000
+ExdiVBox [13080] IeXdiServer::GetRunStatus entered : 0x00000000
+ExdiVBox [13080] IeXdiServer::GetRunStatus halted PC=0x80A76552 : 0x00000000
+ExdiVBox [13080] Legacy Ioctl called: input=4 outputCapacity=40 : 0x00000000
+ExdiVBox [13080] Ioctl request DWORD=0x56444B47 : 0x00000000
+ExdiVBox [13080] Ioctl VDKG returned KdVersionBlock=0x808973B8 KernBase=0x80800000 PsLoadedModuleList=0x808A8E48 DebuggerDataList=0x80A00004 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80A00004 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: E0 73 89 80 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808973E0 count=24 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 04 00 A0 80 04 00 A0 80 00 00 00 00 00 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=24 bytes=24 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808973E0 count=792 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 04 00 A0 80 04 00 A0 80 00 00 00 00 00 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=792 bytes=792 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x8081B610 count=261 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 33 37 39 30 2E 73 72 76 30 33 5F 73 70 32 5F 72 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=261 bytes=261 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808A8E48 count=8 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: C8 D3 FD 89 28 69 C5 89 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=8 bytes=8 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x89FDD3C8 count=72 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 60 D3 FD 89 48 8E 8A 80 28 D2 86 80 13 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=72 bytes=72 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0xE1000008 count=60 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 5C 00 57 00 49 00 4E 00 44 00 4F 00 57 00 53 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=60 bytes=60 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80800000 count=64 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=64 bytes=64 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808000D8 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 50 45 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808000D8 count=248 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 50 45 00 00 4C 01 15 00 72 A0 D6 45 00 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=248 bytes=248 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80800000 count=64 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=64 bytes=64 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808000D8 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 50 45 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808000D8 count=248 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 50 45 00 00 4C 01 15 00 72 A0 D6 45 00 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=248 bytes=248 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808001D0 count=840 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 2E 74 65 78 74 00 00 00 59 0E 09 00 00 10 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=840 bytes=840 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809ED00C count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: D6 0D 1F 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DD6 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 6E : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DD7 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 74 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DD8 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 6F : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DD9 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 73 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DDA count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 6B : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DDB count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 72 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DDC count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 6E : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DDD count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 6C : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DDE count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 2E : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DDF count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 65 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DE0 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 78 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DE1 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 65 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809F0DE2 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80891DF8 count=28 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 00 00 00 72 A0 D6 45 00 00 00 00 02 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=28 bytes=28 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80891E34 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 52 53 44 53 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80891E4C count=13 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 6E 74 6F 73 6B 72 6E 6C 2E 70 64 62 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=13 bytes=13 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80800000 count=2 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 4D 5A : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=2 bytes=2 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80800000 count=64 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=64 bytes=64 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808000D8 count=248 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 50 45 00 00 4C 01 15 00 72 A0 D6 45 00 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=248 bytes=248 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808001D0 count=840 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 2E 74 65 78 74 00 00 00 59 0E 09 00 00 10 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=840 bytes=840 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809ED000 count=40 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 00 00 00 72 A0 D6 45 00 00 00 00 D6 0D 1F 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=40 bytes=40 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80891DF8 count=28 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 00 00 00 72 A0 D6 45 00 00 00 00 02 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=28 bytes=28 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80891E34 count=37 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 52 53 44 53 5C DB B8 6C 35 93 D4 49 80 D8 6C 01 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=37 bytes=37 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80891E14 count=28 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 00 00 00 72 A0 D6 45 2B 02 A2 0F 0A 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=28 bytes=28 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x809ED000 count=49881 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 00 00 00 72 A0 D6 45 00 00 00 00 D6 0D 1F 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=49881 bytes=49881 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808A6CE8 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 02 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x8089E844 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 00 00 80 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x808A8DE0 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 10 00 82 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x8089DEC4 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 00 00 E1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0xFFDF0268 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 01 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0xFFDF0264 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 03 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0xFFDF02D0 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 12 01 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0xFFDF0014 count=8 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 90 BF 16 86 50 8F DD 01 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=8 bytes=8 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0xFFDF0008 count=8 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 70 40 C8 A0 00 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=8 bytes=8 : 0x00000000
+ExdiVBox [13080] Legacy QueryInterface {1C733A30-2A1C-11CE-ADE5-00AA0044773D} : 0x80004002
+ExdiVBox [13080] IeXdiX86Context::GetContext entered : 0x00000000
+ExdiVBox [13080] GetContext groups: segments=1 control=1 integer=1 EIP=80A76552 ESP=8089D604 EFLAGS=00000202 CS=0008 SS=0010 GS=0000 FS=0030 ES=0023 DS=0023 : 0x00000000
+ExdiVBox [13080] IeXdiX86Context::GetContext completed : 0x00000000
+ExdiVBox [13080] IeXdiX86Context::GetContext entered : 0x00000000
+ExdiVBox [13080] GetContext groups: segments=1 control=1 integer=1 EIP=80A76552 ESP=8089D604 EFLAGS=00000202 CS=0008 SS=0010 GS=0000 FS=0030 ES=0023 DS=0023 : 0x00000000
+ExdiVBox [13080] IeXdiX86Context::GetContext completed : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80A66540 count=64 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 0A 33 3A 33 93 33 9E 33 D8 36 E7 36 63 37 A4 37 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=64 bytes=64 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80A66552 count=1 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 70 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=1 bytes=1 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80A66552 count=16 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 70 38 B0 38 F1 38 45 39 66 39 DF 39 04 3A 23 3A : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=16 bytes=16 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x8089D604 count=4 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 95 0B 82 80 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=4 bytes=4 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x8089D608 count=16 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: 00 00 00 00 0E 00 00 00 00 00 00 00 00 00 00 00 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=16 bytes=16 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory address=0x80A76552 count=16 width=8 : 0x00000000
+ExdiVBox [13080] ReadVirtualMemory data: C3 CC CC CC CC CC 0F B6 5C 24 08 83 EB 30 FF 24 : 0x00000000
+ExdiVBox [13080] IeXdiServer::ReadVirtualMemory completed elements=16 bytes=16 : 0x00000000

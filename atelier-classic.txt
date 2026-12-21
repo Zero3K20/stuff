@@ -3,411 +3,1025 @@
 #
 # Total Lost Samples: 0
 #
-# Samples: 825  of event 'cpu/cycles/P'
-# Event count (approx.): 18487263477
+# Samples: 12K of event 'cpu/cycles/P'
+# Event count (approx.): 359283354172
 #
-# Overhead  Command  Shared Object                Symbol                                                                                                                                                                                                                                                                                                                                                                                                                                                
-# ........  .......  ...........................  ......................................................................................................................................................................................................................................................................................................................................................................................................................................................
+# Overhead  Command          Shared Object                Symbol                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+# ........  ...............  ...........................  .....................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
 #
-    24.87%  ps2 gpu  aiem                         [.] ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
-            |          
-             --7.21%--ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
-                       |          
-                       |--3.62%--ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
-                       |          ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
-                       |          void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
-                       |          ps2::gif::render(int, unsigned char const*, unsigned int)
-                       |          ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
-                       |          ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
-                       |          run_window(std::function<int ()> const&)
-                       |          main
-                       |          |          
-                       |           --0.88%--0x7fd466c27740
-                       |                     __libc_start_main
-                       |                     _start
-                       |          
-                        --0.66%--0x417fffffffffffff
-
-     4.06%  ps2 gpu  aiem                         [.] ps2::gs::gpu::(anonymous namespace)::emit_all()
-            |          
-             --1.47%--ps2::gs::gpu::(anonymous namespace)::emit_all()
-                       |          
-                        --1.34%--ps2::gs::gpu::(anonymous namespace)::queue_pre(ps2::gs::gpu::(anonymous namespace)::PreOp const&)
-                                  ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
-                                  ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
-                                  ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
-                                  void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
-                                  ps2::gif::render(int, unsigned char const*, unsigned int)
-                                  ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
-                                  ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
-                                  run_window(std::function<int ()> const&)
-                                  main
-
-     2.59%  ps2 gpu  aiem                         [.] std::__detail::_Map_base<unsigned long, std::pair<unsigned long const, unsigned int>, std::allocator<std::pair<unsigned long const, unsigned int> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned long const&)
-            |          
-             --0.55%--std::__detail::_Map_base<unsigned long, std::pair<unsigned long const, unsigned int>, std::allocator<std::pair<unsigned long const, unsigned int> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned long const&)
-
-     2.13%  ps2 gpu  aiem                         [.] void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
-            |          
-             --0.70%--void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
-
-     2.11%  ps2 gpu  aiem                         [.] ps2::gs::gpu::tiles::(anonymous namespace)::Builder::finish(unsigned int* (*)(void*, unsigned long), void*)
-            |          
-             --0.87%--ps2::gs::gpu::tiles::(anonymous namespace)::Builder::finish(unsigned int* (*)(void*, unsigned long), void*)
-                       |          
-                        --0.62%--ps2::gs::gpu::tiles::build_now(unsigned int const*, unsigned int, unsigned int* (*)(void*, unsigned long), void*)
-                                  ps2::gs::gpu::(anonymous namespace)::emit_all()
-
-     2.05%  ps2 gpu  aiem                         [.] ps2::gif::render(int, unsigned char const*, unsigned int)
-            |          
-             --0.61%--ps2::gif::render(int, unsigned char const*, unsigned int)
-                       0x55ffffffff
-
-     1.49%  ps2 gpu  aiem                         [.] ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
-            |          
-             --0.53%--ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
-                       0x6
-
-     1.19%  ps2 gpu  [kernel.kallsyms]            [k] switch_fpu_return
+     6.64%  ps2 emulation    aiem                         [.] gen::unit_0073(ps2::Cpu&, unsigned int, unsigned int)
+     5.98%  ps2 emulation    aiem                         [.] ps2::iop::execute(ps2::iop::Cpu&, long&)
+     5.05%  ps2 emulation    aiem                         [.] ps2::iop::run(unsigned long)
+     4.74%  ps2 emulation    aiem                         [.] gen::unit_0066(ps2::Cpu&, unsigned int, unsigned int)
+     4.60%  ps2 emulation    aiem                         [.] ps2::kernel::(anonymous namespace)::reschedule(ps2::Cpu&)
+     4.53%  ps2 emulation    aiem                         [.] gen::unit_006E(ps2::Cpu&, unsigned int, unsigned int)
+     3.78%  ps2 emulation    aiem                         [.] gen::unit_0074(ps2::Cpu&, unsigned int, unsigned int)
+     3.69%  ps2 emulation    aiem                         [.] ps2::dispatch(ps2::Cpu&, unsigned int, unsigned int)
+     2.76%  ps2 emulation    aiem                         [.] gen::unit_0072(ps2::Cpu&, unsigned int, unsigned int)
+     2.35%  ps2 emulation    aiem                         [.] ps2::run()
+     2.21%  ps2 emulation    libstdc++.so.6.0.35          [.] std::_Rb_tree_increment(std::_Rb_tree_node_base*)
             |
-            ---syscall_return_via_sysret
+            ---std::_Rb_tree_increment(std::_Rb_tree_node_base*)
 
-     1.18%  ps2 gpu  aiem                         [.] ps2::gs::gpu::(anonymous namespace)::queue_pre(ps2::gs::gpu::(anonymous namespace)::PreOp const&)
-            |          
-             --0.62%--ps2::gs::gpu::(anonymous namespace)::queue_pre(ps2::gs::gpu::(anonymous namespace)::PreOp const&)
-
-     1.07%  ps2 gpu  aiem                         [.] ps2::gs::gpu::image_begin(ps2::gs::State const&)
-     1.04%  ps2 gpu  libstdc++.so.6.0.35          [.] operator new(unsigned long)
+     2.07%  ps2 emulation    aiem                         [.] ps2::kernel::handle_syscall(ps2::Cpu&, unsigned int)
+     1.94%  ps2 emulation    aiem                         [.] gen::unit_0067(ps2::Cpu&, unsigned int, unsigned int)
+     1.82%  ps2 emulation    aiem                         [.] ps2::sync_iop()
+     1.73%  ps2 emulation    aiem                         [.] ps2::kernel::service(ps2::Cpu&)
+     1.47%  ps2 emulation    aiem                         [.] ps2::(anonymous namespace)::run_due_events()
+     1.28%  ps2 emulation    aiem                         [.] ps2::ipu::(anonymous namespace)::decode_macroblock(short*, bool, bool, bool, unsigned int)
+     1.27%  ps2 emulation    aiem                         [.] ps2::kernel::must_unwind()
+     1.17%  ps2 emulation    aiem                         [.] ps2::save_context(ps2::Cpu const&, ps2::ThreadContext&)
+     1.16%  ps2 emulation    aiem                         [.] ps2::load_context(ps2::Cpu&, ps2::ThreadContext const&)
+     1.07%  ps2 emulation    aiem                         [.] ps2::dmac::(anonymous namespace)::deliver(int, unsigned int, unsigned int)
+     1.04%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
+     1.00%  ps2 emulation    aiem                         [.] gen::unit_006F(ps2::Cpu&, unsigned int, unsigned int)
+     0.92%  ps2 emulation    aiem                         [.] ps2::syscall(ps2::Cpu&, unsigned int)
+     0.91%  ps2 emulation    [kernel.kallsyms]            [k] pick_task_fair
+     0.81%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e2a
             |
-            ---operator new(unsigned long)
+            ---0x7f540b970e2a
 
-     1.02%  ps2 gpu  aiem                         [.] ps2::gs::write(unsigned int, unsigned long)
-     0.95%  ps2 gpu  libstdc++.so.6.0.35          [.] std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const
-            |
-            ---std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const
-
-     0.91%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6380
-     0.88%  ps2 gpu  libc.so.6                    [.] 0x00000000000a58f4
-            |
-            ---0x7fd466ca58f4
-               ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
-               ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
-               ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
-               void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
-               ps2::gif::render(int, unsigned char const*, unsigned int)
-               ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
-               ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
-               run_window(std::function<int ()> const&)
-               main
-               0x7fd466c27740
-               __libc_start_main
-               _start
-
-     0.86%  ps2 gpu  aiem                         [.] ps2::gs::gpu::tiles::(anonymous namespace)::Builder::add(unsigned int const*, unsigned int, unsigned int)
-     0.84%  ps2 gpu  aiem                         [.] (anonymous namespace)::poll()
-     0.82%  ps2 gpu  [vdso]                       [.] __vdso_clock_gettime
-            |
-            ---__vdso_clock_gettime
-
-     0.82%  ps2 gpu  libc.so.6                    [.] 0x0000000000170e00
-     0.75%  ps2 gpu  [kernel.kallsyms]            [k] srso_return_thunk
-     0.74%  ps2 gpu  libc.so.6                    [.] pthread_rwlock_unlock
-     0.73%  ps2 gpu  aiem                         [.] ps2::gs::gpu::(anonymous namespace)::finish_image_if_done()
-     0.72%  ps2 gpu  libc.so.6                    [.] 0x00000000000a63ba
-     0.71%  ps2 gpu  [kernel.kallsyms]            [k] do_sys_poll
-     0.65%  ps2 gpu  libc.so.6                    [.] cfree
-     0.58%  ps2 gpu  libc.so.6                    [.] 0x00000000000a7188
-     0.56%  ps2 gpu  libc.so.6                    [.] 0x0000000000170dfb
-     0.47%  ps2 gpu  libc.so.6                    [.] pthread_rwlock_rdlock
-     0.46%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000018557
-     0.46%  ps2 gpu  aiem                         [.] ps2::gs::write_packed_generic(unsigned int, ps2::Reg128 const&)
-     0.45%  ps2 gpu  [kernel.kallsyms]            [k] drm_syncobj_query_ioctl
-     0.42%  ps2 gpu  aiem                         [.] ps2::gs::queue::Ring::pop(ps2::gs::queue::Header const&)
-     0.40%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6407
-     0.40%  ps2 gpu  libSDL2-2.0.so.0.3200.70     [.] 0x0000000000025710
-     0.40%  ps2 gpu  libm.so.6                    [.] hypot
-     0.38%  ps2 gpu  [kernel.kallsyms]            [k] rep_movs_alternative
-     0.38%  ps2 gpu  [kernel.kallsyms]            [k] __x64_sys_ioctl
-     0.37%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000174e80
-     0.36%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6394
-     0.36%  ps2 gpu  libc.so.6                    [.] 0x00000000000a718d
-     0.35%  ps2 gpu  libc.so.6                    [.] 0x00000000000a7159
-     0.33%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6780
-     0.33%  ps2 gpu  [kernel.kallsyms]            [k] __update_load_avg_cfs_rq
-     0.33%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d4a0
-     0.33%  ps2 gpu  [kernel.kallsyms]            [k] entry_SYSRETQ_unsafe_stack
-     0.33%  ps2 gpu  aiem                         [.] ps2::gs::queue::Ring::peek(ps2::gs::queue::Header&, unsigned char const*&)
-     0.33%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000000166ec
-     0.30%  ps2 gpu  aiem                         [.] ps2::gs::gpu::draw(ps2::gs::State const&, ps2::gs::Vertex const*, int)
-     0.30%  ps2 gpu  [kernel.kallsyms]            [k] memset_orig
-     0.30%  ps2 gpu  aiem                         [.] ps2::gs::trace::transfer(ps2::gs::State const&, unsigned long)
-     0.29%  ps2 gpu  [kernel.kallsyms]            [k] dequeue_entities
-     0.28%  ps2 gpu  [kernel.kallsyms]            [k] _copy_from_user
-     0.27%  ps2 gpu  [kernel.kallsyms]            [k] __hrtimer_start_range_ns
-     0.27%  ps2 gpu  libc.so.6                    [.] 0x000000000017069c
-     0.27%  ps2 gpu  [kernel.kallsyms]            [k] fdget
-     0.26%  ps2 gpu  [kernel.kallsyms]            [k] __futex_wait
-     0.26%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000000166c2
-     0.26%  ps2 gpu  [kernel.kallsyms]            [k] unix_poll
-     0.26%  ps2 gpu  [kernel.kallsyms]            [k] __x64_sys_poll
-     0.25%  ps2 gpu  libSDL2-2.0.so.0.3200.70     [.] SDL_GetKeyboardState
-     0.25%  ps2 gpu  libSDL3.so.0.4.12            [.] SDL_GetKeyboardState
-     0.25%  ps2 gpu  [kernel.kallsyms]            [k] sched_clock_cpu
-     0.25%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000018596
-     0.24%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000000166aa
-     0.24%  ps2 gpu  libc.so.6                    [.] 0x0000000000170d71
-     0.24%  ps2 gpu  libc.so.6                    [.] 0x0000000000170674
-     0.24%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000000166e8
-     0.24%  ps2 gpu  libc.so.6                    [.] 0x000000000009fff2
-     0.23%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000077c00
-     0.23%  ps2 gpu  aiem                         [.] std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const@plt
-     0.23%  ps2 gpu  libdbus-1.so.3.38.5          [.] _dbus_connection_lock
-     0.23%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007a4ac
-     0.22%  ps2 gpu  aiem                         [.] ps2::gs::write_packed(unsigned int, ps2::Reg128 const&)
-     0.22%  ps2 gpu  libc.so.6                    [.] 0x0000000000170692
-     0.22%  ps2 gpu  libc.so.6                    [.] 0x000000000009fff0
-     0.22%  ps2 gpu  libc.so.6                    [.] pthread_mutex_lock
-     0.21%  ps2 gpu  libdbus-1.so.3.38.5          [.] dbus_connection_ref
-     0.20%  ps2 gpu  [kernel.kallsyms]            [k] __check_object_size
-     0.20%  ps2 gpu  aiem                         [.] ps2::gs::queue::Ring::wait_for_work(int)
-     0.20%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d20d
-     0.19%  ps2 gpu  aiem                         [.] wgpu_core::command::compute::<impl wgpu_core::global::Global>::compute_pass_set_pipeline
-     0.19%  ps2 gpu  [kernel.kallsyms]            [k] __rcu_read_unlock
-     0.19%  ps2 gpu  libc.so.6                    [.] 0x00000000000a7127
-     0.18%  ps2 gpu  aiem                         [.] ps2::gs::write_image(unsigned char const*, unsigned int)
-     0.18%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d4c4
-     0.18%  ps2 gpu  [kernel.kallsyms]            [k] __rcu_read_lock
-     0.18%  ps2 gpu  [kernel.kallsyms]            [k] srso_safe_ret
-     0.18%  ps2 gpu  [kernel.kallsyms]            [k] vfs_write
-     0.17%  ps2 gpu  libdbus-1.so.3.38.5          [.] 0x0000000000035425
-     0.17%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007a494
-     0.17%  ps2 gpu  libc.so.6                    [.] 0x0000000000170df3
-     0.17%  ps2 gpu  libc.so.6                    [.] 0x00000000000a445f
-     0.17%  ps2 gpu  libwayland-client.so.0.25.0  [.] wl_display_get_fd
-     0.17%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d21e
-     0.17%  ps2 gpu  [kernel.kallsyms]            [k] __kfree_rcu_sheaf
-     0.17%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000018ee2
-     0.16%  ps2 gpu  [kernel.kallsyms]            [k] psi_task_switch
-     0.16%  ps2 gpu  libc.so.6                    [.] 0x00000000001716d7
-     0.16%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d218
-     0.16%  ps2 gpu  libc.so.6                    [.] 0x00000000000a459f
-     0.16%  ps2 gpu  [kernel.kallsyms]            [k] ksys_write
-     0.16%  ps2 gpu  aiem                         [.] ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
-     0.16%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d57d
-     0.15%  ps2 gpu  libvulkan_radeon.so          [.] 0x000000000022e123
-     0.15%  ps2 gpu  libc.so.6                    [.] 0x00000000000a674c
-     0.15%  ps2 gpu  [kernel.kallsyms]            [k] sock_poll
-     0.15%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000001c8cf7
-     0.15%  ps2 gpu  libwayland-client.so.0.25.0  [.] wl_list_empty
-     0.15%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000000e63fd
-     0.15%  ps2 gpu  [kernel.kallsyms]            [k] entry_SYSCALL_64_after_hwframe
-     0.15%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000227440
-     0.15%  ps2 gpu  [kernel.kallsyms]            [k] sched_clock_noinstr
-     0.14%  ps2 gpu  [kernel.kallsyms]            [k] reweight_entity
-     0.14%  ps2 gpu  libc.so.6                    [.] 0x00000000000a710f
-     0.14%  ps2 gpu  [kernel.kallsyms]            [k] d_instantiate
-     0.14%  ps2 gpu  aiem                         [.] ps2::gs::queue::render()
-     0.14%  ps2 gpu  aiem                         [.] wgpuComputePassEncoderSetBindGroup
-     0.14%  ps2 gpu  [kernel.kallsyms]            [k] __kmalloc_node_track_caller_noprof
-     0.14%  ps2 gpu  aiem                         [.] (anonymous namespace)::stick(_SDL_GameController*, SDL_GameControllerAxis, SDL_GameControllerAxis, unsigned char&, unsigned char&)
-     0.14%  ps2 gpu  [kernel.kallsyms]            [k] dentry_unlink_inode
-     0.14%  ps2 gpu  [kernel.kallsyms]            [k] ktime_get
-     0.14%  ps2 gpu  libc.so.6                    [.] 0x00000000000a66e0
-     0.14%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6fe5
-     0.14%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000008ac60
-     0.14%  ps2 gpu  [kernel.kallsyms]            [k] perf_ibs_add
-     0.14%  ps2 gpu  aiem                         [.] wgpu_core::command::render::<impl wgpu_core::global::Global>::render_pass_draw
-     0.14%  ps2 gpu  [kernel.kallsyms]            [k] update_cfs_rq_load_avg
-     0.14%  ps2 gpu  aiem                         [.] alloc::raw_vec::RawVecInner<A>::finish_grow
-     0.14%  ps2 gpu  [kernel.kallsyms]            [k] amdgpu_drm_ioctl
-     0.14%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000000166f0
-     0.14%  ps2 gpu  libSDL3.so.0.4.12            [.] SDL_GetGamepadID
-     0.14%  ps2 gpu  libc.so.6                    [.] 0x0000000000170685
-     0.13%  ps2 gpu  [kernel.kallsyms]            [k] error_return
-     0.13%  ps2 gpu  aiem                         [.] wgpu_core::device::queue::PendingWrites::insert_buffer
-     0.13%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6703
-     0.13%  ps2 gpu  [kernel.kallsyms]            [k] update_se
-     0.13%  ps2 gpu  aiem                         [.] std::_Function_handler<void (ps2::gs::DisplayRegs const&), ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)::$_0>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
-     0.13%  ps2 gpu  libc.so.6                    [.] 0x00000000000a525e
-     0.13%  ps2 gpu  libc.so.6                    [.] 0x00000000000a65cc
-     0.13%  ps2 gpu  libc.so.6                    [.] 0x000000000009caa0
-     0.13%  ps2 gpu  libvulkan_radeon.so          [.] 0x000000000001aad0
-     0.13%  ps2 gpu  libc.so.6                    [.] 0x000000000009ffc0
-     0.13%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000015bcc0
-     0.13%  ps2 gpu  [kernel.kallsyms]            [k] locks_remove_posix
-     0.13%  ps2 gpu  [kernel.kallsyms]            [k] sock_alloc_send_pskb
-     0.13%  ps2 gpu  [kernel.kallsyms]            [k] __pmu_ctx_sched_out
-     0.13%  ps2 gpu  aiem                         [.] ps2::gs::gpu::(anonymous namespace)::cache_insert(unsigned long, unsigned char const*, unsigned long, unsigned int&)::$_0::operator()() const
-     0.13%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6400
-     0.13%  ps2 gpu  [kernel.kallsyms]            [k] wait_for_completion_timeout
-     0.13%  ps2 gpu  libdbus-1.so.3.38.5          [.] _dbus_rmutex_unlock
-     0.13%  ps2 gpu  aiem                         [.] ps2::pad_count()
-     0.13%  ps2 gpu  [kernel.kallsyms]            [k] event_sched_in
-     0.13%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d200
-     0.13%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6ed3
-     0.13%  ps2 gpu  aiem                         [.] ps2::gs::gpu::push_display(ps2::gs::gpu::DisplaySource const&, unsigned int, unsigned int)
-     0.13%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6784
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] drm_syncobj_array_wait_timeout.constprop.0
-     0.12%  ps2 gpu  aiem                         [.] wgpu_hal::vulkan::device::<impl wgpu_hal::Device for wgpu_hal::vulkan::Device>::create_buffer
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] dma_fence_chain_signaled
-     0.12%  ps2 gpu  libdbus-1.so.3.38.5          [.] 0x0000000000035480
-     0.12%  ps2 gpu  libvulkan_radeon.so          [.] 0x00000000001143de
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] account_llc_dequeue
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x0000000000170e77
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a453e
-     0.12%  ps2 gpu  aiem                         [.] wgpu_core::registry::Registry<T>::get
-     0.12%  ps2 gpu  libSDL3.so.0.4.12            [.] SDL_GetBooleanProperty
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a7155
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] tmigr_requires_handle_remote
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] write_marker_to_buffer
-     0.12%  ps2 gpu  aiem                         [.] alloc::raw_vec::RawVec<T,A>::grow_one
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x0000000000170d0d
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x000000000017068a
-     0.12%  ps2 gpu  aiem                         [.] ps2::quick_notice(ps2::QuickNotice&)
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] kmem_cache_free
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000001705f0
-     0.12%  ps2 gpu  aiem                         [.] ps2::gs::gpu::tiles::build_now(unsigned int const*, unsigned int, unsigned int* (*)(void*, unsigned long), void*)
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] dput.part.0
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x000000000009ca33
-     0.12%  ps2 gpu  libvulkan_radeon.so          [.] 0x0000000000188c40
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6389
-     0.12%  ps2 gpu  aiem                         [.] wgpu_core::present::<impl wgpu_core::instance::Surface>::get_current_texture
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] futex_wait_setup
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x000000000009ffeb
-     0.12%  ps2 gpu  libdbus-1.so.3.38.5          [.] _dbus_list_get_first_link
-     0.12%  ps2 gpu  aiem                         [.] ps2::gs::gpu::hw::enabled()
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a57a6
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] __update_load_avg_blocked_se
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6759
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a4450
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] hook_file_ioctl
-     0.12%  ps2 gpu  aiem                         [.] wgpuBufferGetConstMappedRange
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] update_sd_lb_stats.constprop.0
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] __kmalloc_noprof
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6982
-     0.12%  ps2 gpu  libdbus-1.so.3.38.5          [.] _dbus_rmutex_lock
-     0.12%  ps2 gpu  aiem                         [.] wgpu_core::device::queue::Queue::write_staging_buffer_impl
-     0.12%  ps2 gpu  libvulkan_radeon.so          [.] 0x000000000010b5fa
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] avg_vruntime
-     0.12%  ps2 gpu  aiem                         [.] wgpu_core::command::CommandEncoderStatus::lock_encoder
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a714e
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x0000000000170e6a
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] __virt_addr_valid
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] __fsnotify_parent
-     0.12%  ps2 gpu  [kernel.kallsyms]            [k] rb_erase
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x00000000000a448e
-     0.12%  ps2 gpu  aiem                         [.] memcpy@plt
-     0.12%  ps2 gpu  libc.so.6                    [.] 0x0000000000170669
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] futex_setup_timer
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a5855
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] drm_file_update_pid
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6fdd
-     0.11%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d4a4
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] __update_load_avg_se
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] __x64_sys_ppoll
-     0.11%  ps2 gpu  aiem                         [.] <smallvec::SmallVec<A> as core::iter::traits::collect::Extend<<A as smallvec::Array>::Item>>::extend
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] select_task_rq_fair
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x0000000000170e11
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] __fput
-     0.11%  ps2 gpu  libc.so.6                    [.] ppoll
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] rcu_cblist_dequeue
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] arch_scale_freq_tick
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a586b
-     0.11%  ps2 gpu  aiem                         [.] ps2::gs::(anonymous namespace)::trip::serve_all()
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x000000000017069e
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] dl_server_update
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] kmem_cache_alloc_noprof
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6eab
-     0.11%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d750
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a45dd
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a717b
-     0.11%  ps2 gpu  libdbus-1.so.3.38.5          [.] 0x0000000000034b89
-     0.11%  ps2 gpu  libvulkan_radeon.so          [.] 0x000000000022f8d8
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x000000000009407f
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a643e
-     0.11%  ps2 gpu  libvulkan_radeon.so          [.] 0x00000000001148d4
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a5874
-     0.11%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000008ae10
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] __hrtimer_run_queues
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] syscall_return_via_sysret
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a65db
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6fec
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a44b7
-     0.11%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000054fc5
-     0.11%  ps2 gpu  libdbus-1.so.3.38.5          [.] 0x0000000000034b35
-     0.11%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000018ec0
-     0.11%  ps2 gpu  aiem                         [.] ps2::gs::gpu::(anonymous namespace)::submit(WGPUTextureViewImpl*)
-     0.11%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000018570
-     0.11%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000016670
-     0.11%  ps2 gpu  libc.so.6                    [.] 0x00000000000a64a4
-     0.11%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000055e40
-     0.11%  ps2 gpu  [kernel.kallsyms]            [k] drm_ioctl
-     0.11%  ps2 gpu  aiem                         [.] wgpuComputePassEncoderSetPipeline
-     0.11%  ps2 gpu  libvulkan_radeon.so          [.] 0x000000000018cfe6
-     0.11%  ps2 gpu  aiem                         [.] run_window(std::function<int ()> const&)
-     0.10%  ps2 gpu  libc.so.6                    [.] 0x00000000000a645b
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000006deb0
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] datagram_poll
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000020beec
-     0.10%  ps2 gpu  aiem                         [.] ps2::gs::gpu::flush()
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] timerqueue_linked_add
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] __cgroup_account_cputime_field
-     0.10%  ps2 gpu  libvulkan_radeon.so          [.] 0x00000000001e2640
-     0.10%  ps2 gpu  libc.so.6                    [.] 0x00000000000a716b
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000020b9bd
-     0.10%  ps2 gpu  aiem                         [.] ps2::gs::gpu::(anonymous namespace)::batch_ranges_now()
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000001c8a1f
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000001853f
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] drm_ioctl_kernel
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x0000000000055e44
-     0.10%  ps2 gpu  libc.so.6                    [.] 0x000000000009ca28
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007cd90
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x000000000007d787
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] entity_lag.isra.0
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] entry_SYSCALL_64
-     0.10%  ps2 gpu  libc.so.6                    [.] 0x00000000000a66a0
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] hrtimer_setup_sleeper_on_stack
-     0.10%  ps2 gpu  libdbus-1.so.3.38.5          [.] dbus_connection_read_write
-     0.10%  ps2 gpu  libwayland-client.so.0.25.0  [.] wl_display_prepare_read_queue
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] file_close_fd
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] xa_load
-     0.10%  ps2 gpu  libc.so.6                    [.] 0x00000000000a58fb
-     0.10%  ps2 gpu  aiem                         [.] ps2::gs::queue::role()
-     0.10%  ps2 gpu  libc.so.6                    [.] 0x00000000000a674f
-     0.10%  ps2 gpu  aiem                         [.] ps2::pad_rumble(int)
-     0.10%  ps2 gpu  libdbus-1.so.3.38.5          [.] 0x0000000000034b15
-     0.10%  ps2 gpu  libc.so.6                    [.] 0x00000000000a57e4
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] __pm_runtime_resume
-     0.10%  ps2 gpu  [kernel.kallsyms]            [k] kfree
-     0.10%  ps2 gpu  libffi.so.8.4.1              [.] ffi_call
-     0.10%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000001c8aa4
-     0.09%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6f0b
-     0.09%  ps2 gpu  libvulkan_radeon.so          [.] 0x00000000000d010f
-     0.09%  ps2 gpu  [kernel.kallsyms]            [k] __kmalloc_cache_noprof
-     0.09%  ps2 gpu  [kernel.kallsyms]            [k] ksys_read
-     0.09%  ps2 gpu  [kernel.kallsyms]            [k] update_curr
-     0.09%  ps2 gpu  libc.so.6                    [.] 0x00000000000a7132
-     0.09%  ps2 gpu  libc.so.6                    [.] ioctl
-     0.09%  ps2 gpu  [kernel.kallsyms]            [k] perf_adjust_freq_unthr_events
-     0.09%  ps2 gpu  libc.so.6                    [.] malloc
-     0.09%  ps2 gpu  [kernel.kallsyms]            [k] do_syscall_64
-     0.09%  ps2 gpu  aiem                         [.] ps2::gs::gpu::apply_pending_scale()
-     0.09%  ps2 gpu  libc.so.6                    [.] 0x00000000001739c0
-     0.09%  ps2 gpu  libc.so.6                    [.] 0x000000000009ca58
-     0.09%  ps2 gpu  libc.so.6                    [.] 0x00000000000a66c4
-     0.09%  ps2 gpu  libc.so.6                    [.] 0x00000000000a718c
-     0.08%  ps2 gpu  libc.so.6                    [.] 0x00000000000a6ea0
-     0.08%  ps2 gpu  [kernel.kallsyms]            [k] psi_group_change
-     0.08%  ps2 gpu  [kernel.kallsyms]            [k] srso_untrain_ret
-     0.08%  ps2 gpu  [kernel.kallsyms]            [k] perf_ctx_unlock
-     0.08%  ps2 gpu  [kernel.kallsyms]            [k] drm_syncobj_find_fence
-     0.01%  ps2 gpu  libSDL3.so.0.4.12            [.] 0x00000000000f7db5
-     0.00%  ps2 gpu  libstdc++.so.6.0.35          [.] std::chrono::_V2::steady_clock::now()
-     0.00%  ps2 gpu  [kernel.kallsyms]            [k] exit_to_user_mode_loop
-     0.00%  ps2 gpu  [kernel.kallsyms]            [k] perf_event_update_userpage
-     0.00%  ps2 gpu  [kernel.kallsyms]            [k] perf_ibs_handle_irq
-     0.00%  ps2 gpu  [kernel.kallsyms]            [k] calc_timer_values
-     0.00%  ps2 gpu  [kernel.kallsyms]            [k] local_clock_noinstr
+     0.79%  ps2 emulation    aiem                         [.] ps2::sif::pump()
+     0.76%  ps2 emulation    aiem                         [.] ps2::kernel::(anonymous namespace)::current()
+     0.73%  ps2 emulation    [kernel.kallsyms]            [k] update_curr
+     0.70%  ps2 emulation    aiem                         [.] ps2::ipu::(anonymous namespace)::step()
+     0.60%  ps2 emulation    aiem                         [.] void std::vector<unsigned char, std::allocator<unsigned char> >::_M_range_insert<unsigned char*>(__gnu_cxx::__normal_iterator<unsigned char*, std::vector<unsigned char, std::allocator<unsigned char> > >, unsigned char*, unsigned char*, std::forward_iterator_tag)
+     0.55%  ps2 emulation    aiem                         [.] std::_Rb_tree_increment(std::_Rb_tree_node_base*)@plt
+     0.54%  ps2 emulation    aiem                         [.] ps2::ipu::(anonymous namespace)::convert(unsigned char const*, bool)
+     0.52%  ps2 emulation    aiem                         [.] ps2::hw::dmac_pending()
+     0.51%  ps2 emulation    aiem                         [.] ps2::ipu::idct(int const*, short*)
+     0.48%  ps2 emulation    aiem                         [.] ps2::iop::hw::next_pending_interrupt()
+     0.46%  ps2 emulation    libc.so.6                    [.] __sched_yield
+     0.44%  ps2 emulation    aiem                         [.] ps2::ipu::(anonymous namespace)::peek(unsigned int)
+     0.42%  ps2 emulation    aiem                         [.] ps2::slow_st32(unsigned int, unsigned int)
+     0.42%  ps2 emulation    aiem                         [.] ps2::iop::kernel::deliver_interrupts()
+     0.40%  ps2 emulation    aiem                         [.] ps2::ipu::read32(unsigned int)
+     0.39%  ps2 emulation    aiem                         [.] ps2::dmac::(anonymous namespace)::run_chain(int)
+     0.38%  ps2 emulation    [kernel.kallsyms]            [k] update_se
+     0.38%  ps2 emulation    aiem                         [.] ps2::dmac::ipu_pull(unsigned char*)
+     0.36%  ps2 emulation    aiem                         [.] ps2::dmac::(anonymous namespace)::ipu_push_one(unsigned char const*)
+     0.36%  ps2 sound        aiem                         [.] ps2sound::Stretcher::step(double)
+     0.36%  ps2 emulation    [kernel.kallsyms]            [k] __schedule
+     0.36%  ps2 emulation    aiem                         [.] ps2::iop::spu2::reset()::$_0::__invoke(ps2::iop::kernel::Job const&)
+     0.35%  ps2 emulation    aiem                         [.] ps2::quick::frame_digest()
+     0.32%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::emit_all()
+     0.32%  ps2 emulation    aiem                         [.] ps2::sif::set_dma(unsigned int, unsigned int)
+     0.30%  ps2 emulation    aiem                         [.] ps2::mfc0(ps2::Cpu&, unsigned int, unsigned int)
+     0.30%  ps2 emulation    [kernel.kallsyms]            [k] srso_safe_ret
+     0.29%  ps2 emulation    [kernel.kallsyms]            [k] srso_return_thunk
+     0.29%  ps2 emulation    aiem                         [.] ps2::now()
+     0.28%  ps2 emulation    aiem                         [.] ps2::slow_ld32(unsigned int)
+     0.28%  ps2 emulation    aiem                         [.] ps2::hw::intc_pending()
+     0.28%  ps2 emulation    aiem                         [.] memcpy@plt
+     0.28%  ps2 emulation    [kernel.kallsyms]            [k] entry_SYSRETQ_unsafe_stack
+     0.26%  ps2 emulation    libc.so.6                    [.] cfree
+     0.24%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e0e
+     0.23%  ps2 emulation    aiem                         [.] gen::unit_0077(ps2::Cpu&, unsigned int, unsigned int)
+     0.23%  ps2 emulation    [kernel.kallsyms]            [k] do_syscall_64
+     0.23%  ps2 emulation    aiem                         [.] ps2::st128_other(unsigned int, ps2::Reg128 const&)
+     0.22%  ps2 emulation    aiem                         [.] ps2::dmac::ipu_push_many(unsigned char const*, unsigned long)
+     0.22%  ps2 emulation    [kernel.kallsyms]            [k] pick_eevdf
+     0.22%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d0d
+     0.21%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e05
+     0.21%  ps2 emulation    aiem                         [.] ps2::ipu::write32(unsigned int, unsigned int)
+     0.20%  ps2 emulation    [kernel.kallsyms]            [k] entry_SYSCALL_64_after_hwframe
+     0.20%  ps2 emulation    aiem                         [.] ps2::dmac::write(unsigned int, unsigned int)
+     0.19%  ps2 emulation    [kernel.kallsyms]            [k] do_sched_yield
+     0.18%  ps2 emulation    aiem                         [.] gen::unit_0070(ps2::Cpu&, unsigned int, unsigned int)
+     0.17%  ps2 emulation    aiem                         [.] ps2::(anonymous namespace)::resolve(unsigned int)
+     0.17%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e00
+     0.17%  ps2 emulation    libc.so.6                    [.] 0x0000000000170eac
+     0.16%  ps2 emulation    aiem                         [.] ps2::st32_other(unsigned int, unsigned int)
+     0.16%  ps2 emulation    libc.so.6                    [.] 0x0000000000170de4
+     0.16%  ps2 emulation    aiem                         [.] ps2::hw::write32(unsigned int, unsigned int)
+     0.16%  ps2 emulation    [kernel.kallsyms]            [k] update_rq_clock
+     0.15%  ps2 emulation    [kernel.kallsyms]            [k] sched_clock_cpu
+     0.15%  ps2 vu1          aiem                         [.] ps2::gif::transfer(int, unsigned char const*, unsigned int)
+     0.15%  ps2 gpu          aiem                         [.] std::__detail::_Map_base<unsigned long, std::pair<unsigned long const, unsigned int>, std::allocator<std::pair<unsigned long const, unsigned int> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned long const&)
+     0.15%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dfb
+     0.14%  ps2 emulation    aiem                         [.] ps2::gs::queue::Ring::post(ps2::gs::queue::Type, unsigned int, unsigned int, void const*, unsigned int)
+     0.14%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e0a
+     0.14%  ps2 emulation    libc.so.6                    [.] 0x0000000000170df3
+     0.14%  ps2 emulation    aiem                         [.] ps2::set_interrupts(ps2::Cpu&, bool)
+     0.14%  ps2 emulation    libstdc++.so.6.0.35          [.] std::_Rb_tree_rebalance_for_erase(std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)
+     0.14%  ps2 emulation    aiem                         [.] ps2::ipu::(anonymous namespace)::pull()
+     0.13%  ps2 emulation    aiem                         [.] int ps2::kernel::(anonymous namespace)::lowest_free<std::map<int, ps2::kernel::(anonymous namespace)::Semaphore, std::less<int>, std::allocator<std::pair<int const, ps2::kernel::(anonymous namespace)::Semaphore> > > >(std::map<int, ps2::kernel::(anonymous namespace)::Semaphore, std::less<int>, std::allocator<std::pair<int const, ps2::kernel::(anonymous namespace)::Semaphore> > > const&, int, int)
+     0.13%  ps2 emulation    aiem                         [.] gen::unit_0071(ps2::Cpu&, unsigned int, unsigned int)
+     0.12%  ps2 emulation    libc.so.6                    [.] malloc
+     0.12%  ps2 emulation    aiem                         [.] ps2::sif::(anonymous namespace)::reply_call(ps2::sif::(anonymous namespace)::Call const&)
+     0.11%  ps2 emulation    libc.so.6                    [.] 0x0000000000170de0
+     0.11%  ps2 emulation    aiem                         [.] ps2::iop::hw::read(unsigned int, unsigned int)
+     0.11%  ps2 emulation    [kernel.kallsyms]            [k] schedule
+     0.11%  ps2 emulation    [kernel.kallsyms]            [k] __x64_sys_sched_yield
+     0.11%  ps2 emulation    [kernel.kallsyms]            [k] update_curr_dl_se
+     0.10%  ps2 emulation    [kernel.kallsyms]            [k] sched_clock_noinstr
+     0.10%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dee
+     0.10%  ps2 emulation    [kernel.kallsyms]            [k] raw_spin_rq_lock_nested.constprop.0
+     0.10%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bb7
+     0.10%  ps2 emulation    libstdc++.so.6.0.35          [.] std::_Rb_tree_insert_and_rebalance(bool, std::_Rb_tree_node_base*, std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)
+     0.10%  ps2 emulation    libc.so.6                    [.] 0x0000000000170df7
+     0.09%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e8e
+     0.09%  ps2 gpu          aiem                         [.] ps2::gs::gpu::tiles::(anonymous namespace)::Builder::finish(unsigned int* (*)(void*, unsigned long), void*)
+     0.09%  ps2 emulation    aiem                         [.] ps2::gif::(anonymous namespace)::scan(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, bool, int)
+     0.09%  ps2 emulation    libstdc++.so.6.0.35          [.] operator new(unsigned long)
+     0.09%  ps2 emulation    aiem                         [.] ps2::iop::call_hle(ps2::iop::Cpu&, unsigned int)
+     0.09%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bb0
+     0.08%  ps2 emulation    aiem                         [.] ps2::dmac::read(unsigned int)
+     0.08%  ps2 emulation    aiem                         [.] ps2::gif::transfer(int, unsigned char const*, unsigned int)
+     0.08%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d84
+     0.08%  ps2 emulation    aiem                         [.] ps2::slow_st128(unsigned int, ps2::Reg128 const&)
+     0.08%  ps2 emulation    aiem                         [.] ps2::slow_st8(unsigned int, unsigned char)
+     0.08%  ps2 gpu          aiem                         [.] ps2::gs::write(unsigned int, unsigned long)
+     0.08%  ps2 emulation    aiem                         [.] ps2::inflate_raw(unsigned char const*, unsigned long, unsigned char*, unsigned long, unsigned long*, char const**)
+     0.08%  ps2 emulation    aiem                         [.] ps2::iop::spu2::read(unsigned int, unsigned int)
+     0.08%  ps2 emulation    aiem                         [.] ps2::iop::spu2::(anonymous namespace)::check_irq(unsigned int, unsigned int)
+     0.08%  ps2 emulation    [vdso]                       [.] __vdso_clock_gettime
+     0.08%  ps2 gpu          aiem                         [.] void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
+     0.07%  ps2 emulation    [kernel.kallsyms]            [k] yield_task_fair
+     0.07%  ps2 vu1          aiem                         [.] ps2::gs::queue::Ring::post(ps2::gs::queue::Type, unsigned int, unsigned int, void const*, unsigned int)
+     0.07%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d95
+     0.07%  ps2 emulation    aiem                         [.] (anonymous namespace)::pace()
+     0.07%  ps2 gpu          aiem                         [.] ps2::gs::gpu::tiles::(anonymous namespace)::Builder::add(unsigned int const*, unsigned int, unsigned int)
+     0.07%  ps2 emulation    aiem                         [.] ps2::sif::(anonymous namespace)::rpc_loop(ps2::iop::Cpu&)
+     0.07%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bdf
+     0.07%  ps2 emulation    [kernel.kallsyms]            [k] __cgroup_account_cputime
+     0.07%  ps2 emulation    aiem                         [.] ps2::ipu::read64(unsigned int)
+     0.07%  ps2 emulation    libc.so.6                    [.] 0x0000000000170da2
+     0.07%  ps2 emulation    [kernel.kallsyms]            [k] sched_clock
+     0.07%  ps2 emulation    aiem                         [.] ps2::st8_other(unsigned int, unsigned char)
+     0.07%  ps2 emulation    [kernel.kallsyms]            [k] rcu_note_context_switch
+     0.07%  ps2 emulation    libc.so.6                    [.] 0x0000000000170db7
+     0.07%  ps2 emulation    [kernel.kallsyms]            [k] prandom_u32_state
+     0.07%  ps2 emulation    aiem                         [.] std::deque<int, std::allocator<int> >::operator=(std::deque<int, std::allocator<int> > const&)
+     0.07%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bc5
+     0.07%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000001853f
+     0.06%  ps2 emulation    [kernel.kallsyms]            [k] raw_spin_rq_lock_nested
+     0.06%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::queue_pre(ps2::gs::gpu::(anonymous namespace)::PreOp const&)
+     0.06%  ps2 emulation    aiem                         [.] ps2::kernel::(anonymous namespace)::run_guest(ps2::Cpu&, ps2::kernel::(anonymous namespace)::Routine, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int)
+     0.06%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bb4
+     0.06%  ps2 vu1          [kernel.kallsyms]            [k] futex_wait
+     0.06%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e1d
+     0.06%  ps2 emulation    aiem                         [.] ps2::ipu::(anonymous namespace)::decode(ps2::ipu::(anonymous namespace)::Lookup const&)
+     0.06%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::finish_image_if_done()
+     0.05%  ps2 emulation    aiem                         [.] ps2::ipu::(anonymous namespace)::peek_soft(unsigned int, unsigned long&)
+     0.05%  ps2 emulation    libstdc++.so.6.0.35          [.] operator delete(void*)
+     0.05%  ps2 emulation    aiem                         [.] ps2::gs::queue::Ring::publish(bool)
+     0.05%  ps2 gpu          [kernel.kallsyms]            [k] native_irq_return_iret
+     0.05%  ps2 emulation    [kernel.kallsyms]            [k] entry_SYSCALL_64
+     0.05%  ps2 emulation    [kernel.kallsyms]            [k] __pick_next_task
+     0.05%  ps2 emulation    [kernel.kallsyms]            [k] __softirqentry_text_end
+     0.05%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e60
+     0.05%  ps2 emulation    aiem                         [.] ps2::sdl(ps2::Reg128 const&, unsigned int)
+     0.05%  ps2 emulation    libc.so.6                    [.] 0x0000000000170de9
+     0.05%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d75
+     0.05%  ps2 gpu          aiem                         [.] ps2::gs::gpu::image_begin(ps2::gs::State const&)
+     0.05%  ps2 emulation    libc.so.6                    [.] 0x0000000000170c70
+     0.05%  ps2 emulation    aiem                         [.] std::map<int, ps2::kernel::(anonymous namespace)::Semaphore, std::less<int>, std::allocator<std::pair<int const, ps2::kernel::(anonymous namespace)::Semaphore> > >::operator[](int const&)
+     0.05%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d78
+     0.05%  ps2 vu1          aiem                         [.] ps2::gs::queue::Ring::peek(ps2::gs::queue::Header&, unsigned char const*&)
+     0.05%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e86
+     0.05%  ps2 gpu          [kernel.kallsyms]            [k] _copy_from_user
+     0.05%  ps2 emulation    aiem                         [.] ps2::sif::(anonymous namespace)::start_request(ps2::iop::Cpu&, ps2::iop::kernel::Thread&, ps2::sif::(anonymous namespace)::Request const&, unsigned int)
+     0.05%  ps2 gpu          aiem                         [.] ps2::gs::gpu::draw(ps2::gs::State const&, ps2::gs::Vertex const*, int)
+     0.04%  ps2 gpu          libstdc++.so.6.0.35          [.] operator new(unsigned long)
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170db1
+     0.04%  ps2 emulation    [kernel.kallsyms]            [k] hrtimer_start_range_ns_user
+     0.04%  ps2 vu1          aiem                         [.] ps2::run_vu_thread()
+     0.04%  ps2 emulation    aiem                         [.] ps2::iop::kernel::now()
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d9c
+     0.04%  ps2 emulation    aiem                         [.] ps2::hw::intc_raise(unsigned int)
+     0.04%  ps2 emulation    aiem                         [.] ps2::iop::live::active()
+     0.04%  ps2 emulation    aiem                         [.] ps2::(anonymous namespace)::decode_sym(ps2::(anonymous namespace)::InBits&, ps2::(anonymous namespace)::Inf const&)
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e13
+     0.04%  ps2 emulation    aiem                         [.] ps2::gif::(anonymous namespace)::out(int, unsigned char const*, unsigned int)
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170ea6
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170da5
+     0.04%  ps2 emulation    aiem                         [.] ps2::iop::spu2::(anonymous namespace)::write_rings(int, short const (*) [32])
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d7e
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e77
+     0.04%  ps2 emulation    aiem                         [.] ps2::slow_st64(unsigned int, unsigned long)
+     0.04%  ps2 emulation    aiem                         [.] ps2::sif::(anonymous namespace)::finish_request(ps2::iop::Cpu&, ps2::iop::kernel::Thread&)
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bbb
+     0.04%  ps2 gpu          aiem                         [.] (anonymous namespace)::poll()
+     0.04%  ps2 gpu          libc.so.6                    [.] pthread_mutex_lock
+     0.04%  ps2 gpu          [kernel.kallsyms]            [k] fdget
+     0.04%  ps2 vu1          aiem                         [.] void std::vector<unsigned char, std::allocator<unsigned char> >::_M_range_insert<unsigned char const*>(__gnu_cxx::__normal_iterator<unsigned char*, std::vector<unsigned char, std::allocator<unsigned char> > >, unsigned char const*, unsigned char const*, std::forward_iterator_tag)
+     0.04%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001c92a0
+     0.04%  ps2 emulation    aiem                         [.] ps2::slow_ld64(unsigned int)
+     0.04%  ps2 gpu          [vdso]                       [.] __vdso_clock_gettime
+     0.04%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e97
+     0.04%  ps2 vu1          aiem                         [.] ps2::gif::(anonymous namespace)::out(int, unsigned char const*, unsigned int)
+     0.04%  ps2 emulation    aiem                         [.] ps2::dmac::(anonymous namespace)::start(int)
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e6f
+     0.03%  ps2 emulation    aiem                         [.] std::_Rb_tree_insert_and_rebalance(bool, std::_Rb_tree_node_base*, std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)@plt
+     0.03%  ps2 emulation    aiem                         [.] ps2::ipu::(anonymous namespace)::peek_now()
+     0.03%  ps2 emulation    aiem                         [.] ps2::hw::read32(unsigned int)
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dbe
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e73
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e2d
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e35
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dd0
+     0.03%  ps2 submit       libc.so.6                    [.] 0x0000000000170dee
+     0.03%  ps2 emulation    aiem                         [.] ps2::kernel::(anonymous namespace)::signal_sema(ps2::Cpu&, int, bool)
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e3f
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bc1
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170ea1
+     0.03%  ps2 gpu          [kernel.kallsyms]            [k] update_curr
+     0.03%  ps2 emulation    libstdc++.so.6.0.35          [.] operator delete(void*, unsigned long)
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d98
+     0.03%  ps2 emulation    aiem                         [.] ps2::iop::spu2::(anonymous namespace)::feed_input(int)
+     0.03%  ps2 submit       libc.so.6                    [.] 0x0000000000170de4
+     0.03%  ps2 vu1          [kernel.kallsyms]            [k] futex_wait_setup
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dca
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e22
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x00000000001716f3
+     0.03%  ps2 gpu          [kernel.kallsyms]            [k] entry_SYSCALL_64_after_hwframe
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e47
+     0.03%  ps2 submit       libc.so.6                    [.] 0x0000000000170e0e
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e52
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000171680
+     0.03%  ps2 emulation    [kernel.kallsyms]            [k] __futex_hash
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x00000000001716c9
+     0.03%  ps2 emulation    [kernel.kallsyms]            [k] __css_rstat_updated
+     0.03%  ps2 emulation    aiem                         [.] ps2::kernel::(anonymous namespace)::index_semas()
+     0.03%  ps2 emulation    [kernel.kallsyms]            [k] migrate_disable_switch.isra.0
+     0.03%  ps2 vu1          aiem                         [.] ps2::gs::queue::Ring::release_loans(bool)
+     0.03%  ps2 emulation    aiem                         [.] ps2::iop::kernel::block(ps2::iop::Cpu&, ps2::iop::kernel::WaitKind, int)
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000171640
+     0.03%  ps2 submit       libc.so.6                    [.] 0x0000000000170df7
+     0.03%  ps2 emulation    aiem                         [.] std::vector<unsigned char, std::allocator<unsigned char> >::resize(unsigned long)
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x00000000001716c4
+     0.03%  ps2 emulation    aiem                         [.] std::map<int, ps2::kernel::(anonymous namespace)::Semaphore, std::less<int>, std::allocator<std::pair<int const, ps2::kernel::(anonymous namespace)::Semaphore> > >::erase[abi:cxx11](std::_Rb_tree_iterator<std::pair<int const, ps2::kernel::(anonymous namespace)::Semaphore> >)
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e65
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d8b
+     0.03%  ps2 emulation    aiem                         [.] ps2::kernel::(anonymous namespace)::run_dmac(ps2::Cpu&, unsigned int)
+     0.03%  ps2 gpu          [kernel.kallsyms]            [k] __check_object_size
+     0.03%  ps2 emulation    aiem                         [.] ps2::kernel::(anonymous namespace)::wait_sema(ps2::Cpu&, int)
+     0.03%  ps2 gpu          libc.so.6                    [.] 0x00000000000a66c9
+     0.03%  ps2 emulation    libc.so.6                    [.] 0x0000000000170cb6
+     0.03%  ps2 submit       libc.so.6                    [.] 0x0000000000170df3
+     0.02%  ps2 emulation    aiem                         [.] ps2::sif::packet_processed()
+     0.02%  ps2 emulation    aiem                         [.] ps2::slow_ld128(unsigned int, ps2::Reg128&)
+     0.02%  ps2 emulation    aiem                         [.] std::map<unsigned int, ps2::sif::(anonymous namespace)::Call, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ps2::sif::(anonymous namespace)::Call> > >::operator[](unsigned int const&)
+     0.02%  ps2 emulation    aiem                         [.] ps2::dmac::(anonymous namespace)::finish(int)
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] __x64_sys_clock_nanosleep
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e3a
+     0.02%  ps2 vu1          aiem                         [.] ps2::gs::queue::Ring::wait_for_work(int)
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e81
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] _raw_spin_lock
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] x64_sys_call
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dcd
+     0.02%  ps2 gpu          aiem                         [.] std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const@plt
+     0.02%  ps2 gpu          libc.so.6                    [.] 0x00000000000a66e5
+     0.02%  ps2 gpu          [kernel.kallsyms]            [k] do_sys_poll
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] futex_wake
+     0.02%  ps2 emulation    aiem                         [.] std::_Function_handler<void (ps2::iop::Cpu&), ps2::iop::kernel::(anonymous namespace)::def(char const*, unsigned int, char const*, std::function<void (ps2::iop::Cpu&)>)::$_0>::_M_invoke(std::_Any_data const&, ps2::iop::Cpu&)
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e26
+     0.02%  ps2 vu1          aiem                         [.] ps2::gs::queue::post(ps2::gs::queue::Type, unsigned int, unsigned int, void const*, unsigned int)
+     0.02%  ps2 gpu          libc.so.6                    [.] 0x000000000009fff0
+     0.02%  ps2 submit       libc.so.6                    [.] 0x0000000000170de9
+     0.02%  ps2 gpu          [kernel.kallsyms]            [k] entry_SYSRETQ_unsafe_stack
+     0.02%  ps2 submit       aiem                         [.] wgpu_core::command::compute::State::flush_bindings
+     0.02%  ps2 vu1          aiem                         [.] ps2::gs::queue::role()
+     0.02%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::submit(WGPUTextureViewImpl*)
+     0.02%  ps2 emulation    aiem                         [.] gen::unit_006D(ps2::Cpu&, unsigned int, unsigned int)
+     0.02%  ps2 gpu          libc.so.6                    [.] 0x0000000000170e0e
+     0.02%  ps2 gpu          [kernel.kallsyms]            [k] update_cfs_rq_load_avg
+     0.02%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::plan_decodes(unsigned int)
+     0.02%  ps2 gpu          libc.so.6                    [.] 0x0000000000170674
+     0.02%  ps2 gpu          aiem                         [.] ps2::gs::write_packed(unsigned int, ps2::Reg128 const&)
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dc4
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dba
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] tick_nohz_handler
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] ktime_get_update_offsets_now
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dab
+     0.02%  ps2 emulation    aiem                         [.] ps2::mmi::psrlh(ps2::Reg128&, ps2::Reg128 const&, unsigned int)
+     0.02%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d4a0
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] futex_hash
+     0.02%  ps2 emulation    aiem                         [.] ps2::dmac::owns(unsigned int)
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] memcpy_orig
+     0.02%  ps2 gpu          aiem                         [.] ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+     0.02%  ps2 emulation    aiem                         [.] std::_Function_handler<void (ps2::iop::Cpu&), void (*)(ps2::iop::Cpu&)>::_M_invoke(std::_Any_data const&, ps2::iop::Cpu&)
+     0.02%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000018557
+     0.02%  ps2 emulation    aiem                         [.] ps2::sync_iop_for_read()
+     0.02%  ps2 emulation    aiem                         [.] operator delete(void*, unsigned long)@plt
+     0.02%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::texture_id(unsigned int const*, unsigned long&)
+     0.02%  ps2 emulation    aiem                         [.] ps2::hw::dmac_raise(unsigned int)
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x000000000009fff0
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e18
+     0.02%  ps2 emulation    aiem                         [.] ps2::gs::(anonymous namespace)::transfer_vram_range(unsigned long, unsigned long, unsigned long, bool)
+     0.02%  ps2 emulation    aiem                         [.] ps2::iop::watch_copy(char const*, unsigned int, unsigned int, unsigned int, unsigned int)
+     0.02%  ps2 emulation    libc.so.6                    [.] syscall
+     0.02%  ps2 emulation    aiem                         [.] gen::unit_0026(ps2::Cpu&, unsigned int, unsigned int)
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e9c
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170c75
+     0.02%  ps2 gpu          aiem                         [.] ps2::gs::write_packed_generic(unsigned int, ps2::Reg128 const&)
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x0000000000170d91
+     0.02%  ps2 emulation    aiem                         [.] ps2::slow_ld8(unsigned int)
+     0.02%  ps2 emulation    aiem                         [.] std::_Rb_tree_rebalance_for_erase(std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)@plt
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] reweight_entity
+     0.02%  ps2 emulation    aiem                         [.] ps2::iop::sio2::(anonymous namespace)::process()
+     0.02%  ps2 gpu          [kernel.kallsyms]            [k] srso_return_thunk
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] propagate_entity_load_avg
+     0.02%  ps2 emulation    aiem                         [.] ps2::sif::(anonymous namespace)::rpc_finish(ps2::iop::Cpu&)
+     0.02%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d218
+     0.02%  ps2 emulation    libc.so.6                    [.] 0x00000000001716ce
+     0.02%  ps2 emulation    aiem                         [.] ps2::iop::kernel::wake(ps2::iop::kernel::Thread&, unsigned int)
+     0.02%  ps2 emulation    aiem                         [.] std::map<unsigned int, std::deque<ps2::sif::(anonymous namespace)::Request, std::allocator<ps2::sif::(anonymous namespace)::Request> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, std::deque<ps2::sif::(anonymous namespace)::Request, std::allocator<ps2::sif::(anonymous namespace)::Request> > > > >::operator[](unsigned int const&)
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] cpuacct_charge
+     0.02%  ps2 submit       [kernel.kallsyms]            [k] srso_return_thunk
+     0.02%  ps2 emulation    aiem                         [.] std::map<unsigned int, unsigned long, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, unsigned long> > >::operator[](unsigned int const&)
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] __hrtimer_run_queues
+     0.02%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000166c2
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] task_tick_fair
+     0.02%  ps2 emulation    aiem                         [.] ps2::schedule(int, unsigned long, std::function<void ()>)
+     0.02%  ps2 vu1          [kernel.kallsyms]            [k] __futex_wait
+     0.02%  ps2 emulation    aiem                         [.] operator new(unsigned long)@plt
+     0.02%  ps2 gpu          [kernel.kallsyms]            [k] arch_perf_update_userpage
+     0.02%  ps2 emulation    aiem                         [.] void std::vector<unsigned char, std::allocator<unsigned char> >::_M_range_insert<unsigned char const*>(__gnu_cxx::__normal_iterator<unsigned char*, std::vector<unsigned char, std::allocator<unsigned char> > >, unsigned char const*, unsigned char const*, std::forward_iterator_tag)
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] __hrtimer_start_range_ns
+     0.02%  ps2 emulation    [kernel.kallsyms]            [k] rcu_sched_clock_irq
+     0.02%  ps2 gpu          libc.so.6                    [.] 0x00000000000a66e0
+     0.02%  ps2 sound        [kernel.kallsyms]            [k] perf_ctx_enable
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] __kvmalloc_node_noprof
+     0.01%  ps2 emulation    aiem                         [.] ps2::iop::kernel::current()
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] futex_hash
+     0.01%  ps2 emulation    aiem                         [.] memset@plt
+     0.01%  ps2 submit       aiem                         [.] wgpu_hal::vulkan::command::<impl wgpu_hal::CommandEncoder for wgpu_hal::vulkan::CommandEncoder>::begin_render_pass
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::command::render::encode_render_pass
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] _copy_from_user
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] _dbus_connection_ref_unlocked
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] _dbus_connection_unlock
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a718d
+     0.01%  ps2 vu1          [vdso]                       [.] __vdso_clock_gettime
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] srso_safe_ret
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::add_pages(ps2::gs::gpu::(anonymous namespace)::PageMask&, unsigned int, unsigned int, unsigned int, int, int, int, int)
+     0.01%  ps2 gpu          libwayland-client.so.0.25.0  [.] wl_display_get_fd
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a63ba
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] objects_lookup
+     0.01%  ps2 vu1          aiem                         [.] ps2::gs::trip_match(unsigned char const*, unsigned int, ps2::gs::TripTicket&)
+     0.01%  ps2 gpu          aiem                         [.] std::chrono::_V2::steady_clock::now()@plt
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] ktime_get
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __pick_next_task
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __rcu_read_unlock
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000228830
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
+     0.01%  ps2 gpu          aiem                         [.] ps2::gif::render(int, unsigned char const*, unsigned int)
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000020b848
+     0.01%  ps2 gpu          aiem                         [.] ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+     0.01%  ps2 gpu          libstdc++.so.6.0.35          [.] std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const
+     0.01%  ps2 gpu          aiem                         [.] ps2::quick_notice(ps2::QuickNotice&)
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] restore_fpregs_from_fpstate
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000008ac60
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170e05
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x000000000017067f
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __fsnotify_parent
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000b3116
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170dee
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6394
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] amdgpu_sync_fence
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __schedule
+     0.01%  ps2 submit       libc.so.6                    [.] 0x0000000000170bb0
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] futex_hash
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a573f
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] _dbus_rmutex_lock
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] security_file_ioctl
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] futex_setup_timer
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] entry_SYSCALL_64_after_hwframe
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6a20
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] srso_safe_ret
+     0.01%  ps2 gpu          libc.so.6                    [.] cfree
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] do_syscall_64
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] dequeue_entities
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __memcg_slab_free_hook
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::queue::Ring::peek(ps2::gs::queue::Header&, unsigned char const*&)
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __sched_balance_update_blocked_averages
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] update_curr
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::trace::traced(unsigned long)
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] __x64_sys_futex
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] unix_poll
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a7188
+     0.01%  ps2 gpu          aiem                         [.] wgpu_hal::FormatAspects::new
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170df3
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] datagram_poll_queue
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] timerqueue_linked_add
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a66c8
+     0.01%  ps2 submit       libc.so.6                    [.] 0x0000000000170e0a
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __futex_hash
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d200
+     0.01%  ps2 gpu          libstdc++.so.6.0.35          [.] operator delete(void*, unsigned long)
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] _raw_spin_lock
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000176c6
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000545d5
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007a4ac
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] do_futex
+     0.01%  ps2 gpu          aiem                         [.] wgpuSurfaceGetCurrentTexture
+     0.01%  ps2 emulation    aiem                         [.] ps2::iop::hw::dma_progress(unsigned int, unsigned int)
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] psi_group_change
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] entry_SYSRETQ_unsafe_stack
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d4a4
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] set_next_task_idle
+     0.01%  ps2 emulation    aiem                         [.] (anonymous namespace)::PushLog::add(int, int, double)
+     0.01%  ps2 vu1          libc.so.6                    [.] 0x0000000000170bdf
+     0.01%  ps2 emulation    aiem                         [.] std::deque<int, std::allocator<int> >::_M_erase(std::_Deque_iterator<int, int&, int*>)
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] __futex_hash
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170ca2
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] hrtimer_setup_sleeper_on_stack
+     0.01%  ps2 submit       libc.so.6                    [.] 0x0000000000170e05
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a453e
+     0.01%  ps2 emulation    aiem                         [.] ps2::sdr(ps2::Reg128 const&, unsigned int)
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] amdgpu_dm_crtc_handle_crc_irq
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000171692
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] __x64_sys_futex
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x00000000001716c0
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170cc0
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170e1d
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e5c
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a58b1
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] futex_wake
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a66a0
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000001706a2
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x000000000009403c
+     0.01%  ps2 gpu          libc.so.6                    [.] pthread_getspecific
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] sched_clock_stable
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] hrtimer_nanosleep
+     0.01%  ps2 submit       libc.so.6                    [.] clock_gettime
+     0.01%  ps2 emulation    libSDL3.so.0.4.12            [.] 0x000000000022c788
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x00000000001716d3
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] timer_expire_remote
+     0.01%  ps2 emulation    aiem                         [.] SDL_GetPerformanceCounter@plt
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] queued_spin_lock_slowpath
+     0.01%  ps2 emulation    aiem                         [.] std::map<unsigned int, unsigned int, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, unsigned int> > >::operator[](unsigned int const&)
+     0.01%  ps2 emulation    aiem                         [.] ps2::kernel::wake_idle()
+     0.01%  ps2 emulation    aiem                         [.] ps2::ldr(ps2::Reg128&, unsigned int)
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::command::compute::encode_compute_pass
+     0.01%  ps2 emulation    aiem                         [.] std::_Deque_iterator<int, int&, int*> std::__copy_move_dit<false, int, int const&, int const*, std::_Deque_iterator<int, int&, int*> >(std::_Deque_iterator<int, int const&, int const*>, std::_Deque_iterator<int, int const&, int const*>, std::_Deque_iterator<int, int&, int*>)
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] __queue_work
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] vfs_write
+     0.01%  ps2 gpu          libstdc++.so.6.0.35          [.] std::chrono::_V2::steady_clock::now()
+     0.01%  ps2 gpu          libSDL2-2.0.so.0.3200.70     [.] 0x00000000000181e0
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] __account_obj_stock
+     0.01%  ps2 emulation    aiem                         [.] ps2::ipu::dma_started(int)
+     0.01%  ps2 submit       libgcc_s.so.1                [.] __popcountdi2
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e55
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] __hrtimer_cb_get_time
+     0.01%  ps2 emulation    aiem                         [.] gen::unit_000D(ps2::Cpu&, unsigned int, unsigned int)
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] __update_load_avg_cfs_rq
+     0.01%  ps2 gpu          aiem                         [.] __rustc::__rust_alloc
+     0.01%  ps2 submit       libc.so.6                    [.] 0x000000000009403c
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x000000000009ca3c
+     0.01%  ps2 gpu          aiem                         [.] wgpuCommandEncoderBeginComputePass
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] rb_erase_linked
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::device::global::<impl wgpu_core::global::Global>::command_encoder_drop
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] wake_q_add_safe
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000553e5
+     0.01%  ps2 emulation    libSDL3.so.0.4.12            [.] 0x000000000022c814
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] native_irq_return_iret
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] __x86_indirect_thunk_r13
+     0.01%  ps2 emulation    aiem                         [.] std::_Function_handler<void (short const*, unsigned long), void (*)(short const*, unsigned long)>::_M_invoke(std::_Any_data const&, short const*&&, unsigned long&&)
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001e45b6
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] timerqueue_linked_add
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] enqueue_timer
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000022c795
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] update_cfs_rq_load_avg
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] amdgpu_bo_list_create
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bcf
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] __sched_balance_update_blocked_averages
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] srso_safe_ret
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::command::bind::Binder::assign_group
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e4c
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] asm_sysvec_apic_timer_interrupt
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] srso_untrain_ret
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e7c
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] _raw_spin_lock_irqsave
+     0.01%  ps2 emulation    aiem                         [.] ps2::(anonymous namespace)::vblank()
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] ktime_get
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] __update_load_avg_se
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a590c
+     0.01%  ps2 emulation    aiem                         [.] ps2::kernel::on_vblank_start()
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x00000000000a717b
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] SDL_GetWindowFlags
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] plist_del
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170cd0
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dd3
+     0.01%  ps2 gpu          libvulkan_radeon.so          [.] 0x0000000000024fc8
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] record_times
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] amdgpu_drm_ioctl
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::flush_batch()::$_0::__invoke(void*, unsigned long)
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] arch_scale_freq_tick
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] memset_orig
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] amdgpu_ctx_wait_prev_fence
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] error_entry
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000ea2a0
+     0.01%  ps2 emulation    aiem                         [.] ps2::quick::pads_hook(ps2::PadSample (&) [4], unsigned int&)
+     0.01%  ps2 submit       libc.so.6                    [.] 0x00000000001716d3
+     0.01%  ps2 emulation    aiem                         [.] std::priority_queue<ps2::iop::kernel::(anonymous namespace)::Event, std::vector<ps2::iop::kernel::(anonymous namespace)::Event, std::allocator<ps2::iop::kernel::(anonymous namespace)::Event> >, std::greater<ps2::iop::kernel::(anonymous namespace)::Event> >::pop()
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] get_timespec64
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] lapic_next_event
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x000000000017067a
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] timer_recalc_next_expiry
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] update_cfs_group
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e6a
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] __timekeeping_advance
+     0.01%  ps2 emulation    aiem                         [.] std::map<unsigned int, ps2::iop::kernel::(anonymous namespace)::HardTimer, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ps2::iop::kernel::(anonymous namespace)::HardTimer> > >::operator[](unsigned int const&)
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] handle_softirqs
+     0.01%  ps2 emulation    libstdc++.so.6.0.35          [.] __cxa_allocate_exception
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] _raw_spin_lock_irq
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x0000000000679430
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x0000000000196d04
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] update_irq_load_avg
+     0.01%  ps2 emulation    aiem                         [.] std::_Function_handler<void (ps2::iop::Cpu&), ps2::iop::kernel::(anonymous namespace)::install_intrman()::$_6>::_M_invoke(std::_Any_data const&, ps2::iop::Cpu&)
+     0.01%  ps2 emulation    aiem                         [.] ps2::iop::read32(unsigned int)
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] sched_tick
+     0.01%  ps2 emulation    libSDL3.so.0.4.12            [.] 0x000000000022c80c
+     0.01%  ps2 emulation    aiem                         [.] ps2::call(ps2::Cpu&, unsigned int, unsigned int)
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a5240
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] syscall_return_via_sysret
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] tcp_orphan_count_sum
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000018570
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6f37
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a63a3
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] filemap_read
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] tmigr_requires_handle_remote
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170ca6
+     0.01%  ps2 submit       aiem                         [.] wgpuCommandEncoderFinish
+     0.01%  ps2 vu1          libc.so.6                    [.] syscall
+     0.01%  ps2 submit       libstdc++.so.6.0.35          [.] std::condition_variable::wait(std::unique_lock<std::mutex>&)
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] irqentry_enter
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] apic_ack_edge
+     0.01%  ps2 gpu          aiem                         [.] wgpu_core::registry::Registry<T>::get
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] _copy_to_iter
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] entry_untrain_ret
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170dd8
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] _raw_spin_lock_irqsave
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] rep_movs_alternative
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a452b
+     0.01%  ps2 gpu          aiem                         [.] wgpu_core::registry::Registry<T>::get
+     0.01%  ps2 gpu          aiem                         [.] wgpu_core::conv::map_texture_usage
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170cc8
+     0.01%  ps2 gpu          libwayland-client.so.0.25.0  [.] 0x0000000000004b00
+     0.01%  ps2 emulation    aiem                         [.] ps2::watch_span(unsigned int, unsigned int, char const*)
+     0.01%  ps2 emulation    aiem                         [.] ps2::kernel::(anonymous namespace)::remove_handler(ps2::Cpu&, std::vector<ps2::kernel::(anonymous namespace)::Handler, std::allocator<ps2::kernel::(anonymous namespace)::Handler> >&, bool)
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000001668b
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] hidraw_read
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] do_futex
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __refill_obj_stock
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::(anonymous namespace)::trip::serve_all()
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] hrtimer_update_next_event
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] SDL_GetTicks
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] amdgpu_cs_vm_handling
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] timekeeping_update_from_shadow
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000018ecd
+     0.01%  ps2 emulation    aiem                         [.] ps2::dmac::enable_write(unsigned int)
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __hrtimer_setup
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] hrtimer_cancel
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170723
+     0.01%  ps2 emulation    aiem                         [.] void std::__push_heap<__gnu_cxx::__normal_iterator<ps2::iop::kernel::(anonymous namespace)::Event*, std::vector<ps2::iop::kernel::(anonymous namespace)::Event, std::allocator<ps2::iop::kernel::(anonymous namespace)::Event> > >, long, ps2::iop::kernel::(anonymous namespace)::Event, std::greater<ps2::iop::kernel::(anonymous namespace)::Event> >(__gnu_cxx::__normal_iterator<ps2::iop::kernel::(anonymous namespace)::Event*, std::vector<ps2::iop::kernel::(anonymous namespace)::Event, std::allocator<ps2::iop::kernel::(anonymous namespace)::Event> > >, long, long, ps2::iop::kernel::(anonymous namespace)::Event, std::greater<ps2::iop::kernel::(anonymous namespace)::Event>&)
+     0.01%  ps2 emulation    libSDL3.so.0.4.12            [.] 0x000000000022c799
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000018560
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170bd9
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000001705e4
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] 0x0000000000016600
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] rep_movs_alternative
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] irqentry_exit
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] enqueue_hrtimer
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6380
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] _raw_spin_unlock_irq
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] update_fast_timekeeper
+     0.01%  ps2 submit       aiem                         [.] <alloc::vec::Vec<T> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<T,I>>::from_iter
+     0.01%  ps2 emulation    aiem                         [.] ps2::preempt(ps2::Cpu&)
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a678c
+     0.01%  ps2 submit       libc.so.6                    [.] 0x00000000001716c0
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] drm_syncobj_wait_ioctl
+     0.01%  ps2 emulation    libc.so.6                    [.] 0x0000000000170e93
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000006f9f9
+     0.01%  ps2 gpu          aiem                         [.] wgpu_core::resource::Buffer::get_mapped_range
+     0.01%  ps2 gpu          aiem                         [.] gpu_allocator::vulkan::MemoryType::allocate
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] ktime_get
+     0.01%  ps2 vu1          aiem                         [.] ps2::gs::queue::active()
+     0.01%  ps2 gpu          aiem                         [.] wgpu_core::command::render::<impl wgpu_core::global::Global>::command_encoder_begin_render_pass::fill_arc_desc
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] native_send_call_func_single_ipi
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] futex_q_lock
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a57e4
+     0.01%  ps2 gpu          libc.so.6                    [.] __poll
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] fdget_pos
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] x64_sys_call
+     0.01%  ps2 submit       libc.so.6                    [.] 0x00000000001716e4
+     0.01%  ps2 gpu          libdrm.so.2.134.0            [.] drmSyncobjTimelineWait
+     0.01%  ps2 emulation    [kernel.kallsyms]            [k] cyc2ns_read_begin
+     0.01%  ps2 gpu          libc.so.6                    [.] pthread_rwlock_rdlock
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] ctx_sched_out
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] dput.part.0
+     0.01%  ps2 gpu          aiem                         [.] SDL_GameControllerGetButton@plt
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] dbus_connection_ref
+     0.01%  ps2 gpu          aiem                         [.] wgpuBufferGetConstMappedRange
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] drm_syncobj_array_find
+     0.01%  ps2 gpu          aiem                         [.] (anonymous namespace)::stick(_SDL_GameController*, SDL_GameControllerAxis, SDL_GameControllerAxis, unsigned char&, unsigned char&)
+     0.01%  ps2 gpu          libc.so.6                    [.] pthread_rwlock_unlock
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001e197c
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000001667a
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] memset_orig
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000221c05
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] 0x0000000000016ff4
+     0.01%  ps2 gpu          libm.so.6                    [.] llroundf32x
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000016698
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d1b2
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000054550
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d4c4
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] 0x0000000000035543
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000020be7e
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::gpu::apply_pending_scale()
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] ttwu_do_activate
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6a8d
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6407
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000001855d
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170df7
+     0.01%  ps2 submit       libc.so.6                    [.] 0x0000000000170bc1
+     0.01%  ps2 gpu          aiem                         [.] wgpu_core::registry::Registry<T>::get
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] asm_sysvec_apic_timer_interrupt
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000166c9
+     0.01%  ps2 gpu          libc.so.6                    [.] pthread_mutex_trylock
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] psi_group_change
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a58a2
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000001f892
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000176d6
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] 0x0000000000034db4
+     0.01%  ps2 gpu          aiem                         [.] ps2::pad_count()
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] error_entry
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6f0b
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] visit_groups_merge.constprop.0.isra.0
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __dma_fence_unwrap_merge
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] xa_load
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d510
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::cache_insert(unsigned long, unsigned char const*, unsigned long, unsigned int&)::$_0::operator()() const
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000001664d
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6759
+     0.01%  ps2 gpu          aiem                         [.] ps2::video_scale()
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __update_load_avg_cfs_rq
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000064a18
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6992
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] init_file
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] SDL_GetGamepadAxis
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000504d0
+     0.01%  ps2 submit       libwayland-client.so.0.25.0  [.] wl_proxy_marshal_array_flags
+     0.01%  ps2 submit       libwayland-client.so.0.25.0  [.] 0x0000000000003222
+     0.01%  ps2 gpu          libvulkan_radeon.so          [.] 0x000000000018c2b7
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::fmt_words(unsigned int, unsigned int, unsigned int, unsigned int*)
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] _raw_spin_lock
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000093fe0
+     0.01%  ps2 gpu          aiem                         [.] <C as wgpu_hal::dynamic::command::DynCommandEncoder>::copy_buffer_to_buffer
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] rcu_note_context_switch
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000015bcc0
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] kmem_cache_alloc_noprof
+     0.01%  ps2 sound        [kernel.kallsyms]            [k] srso_return_thunk
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::resource::ParentDevice::same_device_as
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] radix_tree_lookup
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] trylock_stock
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::device::queue::Queue::submit
+     0.01%  ps2 gpu          libvulkan_radeon.so          [.] 0x000000000010f63e
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] locks_remove_posix
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a4520
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000028e160
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a69d6
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007a4d0
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000053d8e
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] drm_syncobj_array_wait_timeout.constprop.0
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000168f0
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] sched_clock_cpu
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d440
+     0.01%  ps2 gpu          libdbus-1.so.3.38.5          [.] dbus_connection_unref
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d4be
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::device::UserClosures::fire
+     0.01%  ps2 sound        [kernel.kallsyms]            [k] do_syscall_64
+     0.01%  ps2 sound        libpipewire-0.3.so.0.1608.0  [.] 0x0000000000065a40
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] put_prev_task_fair
+     0.01%  ps2 gpu          libffi.so.8.4.1              [.] 0x0000000000004d20
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6f3a
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] mutex_init_generic
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] poll_freewait
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000001f968
+     0.01%  ps2 gpu          libvulkan_radeon.so          [.] 0x000000000011560a
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000558c2
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000022fd70
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] fsnotify
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d750
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] update_curr_dl_se
+     0.01%  ps2 submit       aiem                         [.] <wgpu_core::track::UsageScope as core::ops::drop::Drop>::drop
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::frame_stats(ps2::gs::Backend const*)
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a674c
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::device::RenderPassContext::check_compatible
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] vfs_read
+     0.01%  ps2 gpu          aiem                         [.] memcpy@plt
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001f20a8
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000001705f0
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] dequeue_entities
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000016688
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] _copy_to_user
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x000000000005be38
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000c5bc0
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __perf_event_task_sched_in
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000d0130
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000c18a0
+     0.01%  ps2 submit       aiem                         [.] gpu_allocator::vulkan::MemoryType::allocate
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] using_native_sched_clock
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170cd0
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::track::texture::TextureTracker::set_and_remove_from_usage_scope_sparse
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] pick_task_fair
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] xas_store
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6eff
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000018580
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] rb_erase_linked
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a4590
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6ad7
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x000000000009ca5c
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a7169
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] sync_file_create
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170660
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::gpu::(anonymous namespace)::cache_insert(unsigned long, unsigned char const*, unsigned long, unsigned int&)
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000022d0ec
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x000000000009ffc0
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::track::UsageScope::new_pooled
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] pwq_dec_nr_in_flight
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __kmalloc_noprof
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6431
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170c70
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a671b
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] __sched_balance_update_blocked_averages
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170de4
+     0.01%  ps2 gpu          aiem                         [.] wgpu_core::command::compute::<impl wgpu_core::global::Global>::compute_pass_set_pipeline
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001e45ce
+     0.01%  ps2 gpu          libwayland-client.so.0.25.0  [.] 0x0000000000004cd7
+     0.01%  ps2 gpu          aiem                         [.] wgpu_core::command::transfer::<impl wgpu_core::global::Global>::command_encoder_copy_buffer_to_buffer
+     0.01%  ps2 gpu          libvulkan_radeon.so          [.] 0x000000000022f6eb
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x0000000000366f7f
+     0.01%  ps2 submit       aiem                         [.] <alloc::vec::Vec<T> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<T,I>>::from_iter
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a678f
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000001f4a2
+     0.01%  ps2 submit       libc.so.6                    [.] 0x0000000000170e65
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __x64_sys_futex
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] pwq_tryinc_nr_active
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __check_heap_object
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] psi_account_irqtime
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] drm_exec_prepare_obj
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] get_futex_key
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __futex_wait
+     0.01%  ps2 vu1          libc.so.6                    [.] 0x0000000000170e0a
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007d204
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] SDL_GetKeyboardState
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] __x64_sys_ioctl
+     0.01%  ps2 submit       aiem                         [.] <C as wgpu_hal::dynamic::command::DynCommandEncoder>::reset_all
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000001716c4
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] psi_account_irqtime
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000d4595
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] vruntime_eligible
+     0.01%  ps2 gpu          libSDL2-2.0.so.0.3200.70     [.] 0x0000000000025710
+     0.01%  ps2 submit       libc.so.6                    [.] 0x00000000001716ce
+     0.01%  ps2 gpu          libSDL2-2.0.so.0.3200.70     [.] 0x0000000000013210
+     0.01%  ps2 submit       libc.so.6                    [.] malloc
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] sched_balance_domains
+     0.01%  ps2 submit       aiem                         [.] gpu_allocator::vulkan::Allocator::free
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000007a4d4
+     0.01%  ps2 vu1          libc.so.6                    [.] 0x0000000000170bbb
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] __css_rstat_updated
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000022cdfc
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] ttwu_queue_wakelist
+     0.01%  ps2 vu1          libc.so.6                    [.] 0x0000000000170df7
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] drm_syncobj_query_ioctl
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000010c619
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] drm_syncobj_transfer_ioctl
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000228370
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] hrtimer_cancel
+     0.01%  ps2 gpu          aiem                         [.] ps2::gs::gpu::display_params(ps2::gs::gpu::DisplaySource const&, unsigned int)
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a4540
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::device::queue::PendingWrites::insert_buffer
+     0.01%  ps2 submit       aiem                         [.] core::ptr::drop_in_place<wgpu_core::command::BasePass<wgpu_core::command::render_command::RenderCommand<wgpu_core::command::encoder_command::ArcReferences>,core::convert::Infallible>>
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] syscall_return_via_sysret
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000176c0
+     0.01%  ps2 submit       aiem                         [.] wgpu_hal::vulkan::command::<impl wgpu_hal::CommandEncoder for wgpu_hal::vulkan::CommandEncoder>::draw
+     0.01%  ps2 submit       aiem                         [.] wgpu_core::resource::Buffer::map_async
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x0000000000170e2a
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000ea672
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] srso_untrain_ret
+     0.01%  ps2 submit       libc.so.6                    [.] 0x00000000000a7100
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000001716c9
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a5752
+     0.01%  ps2 submit       [kernel.kallsyms]            [k] _raw_spin_unlock
+     0.01%  ps2 vu1          libc.so.6                    [.] 0x0000000000170e26
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a5749
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000cbbed
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000008bfa7
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6982
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x000000000006e748
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x0000000000189f15
+     0.01%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000c72a8
+     0.01%  ps2 vu1          libc.so.6                    [.] 0x0000000000170d98
+     0.01%  ps2 submit       aiem                         [.] <T as core::any::Any>::type_id
+     0.01%  ps2 vu1          [kernel.kallsyms]            [k] futex_ref_get
+     0.01%  ps2 gpu          [kernel.kallsyms]            [k] sync_file_ioctl
+     0.01%  ps2 submit       aiem                         [.] <core::iter::adapters::map::Map<I,F> as core::iter::traits::iterator::Iterator>::fold
+     0.01%  ps2 gpu          libSDL2-2.0.so.0.3200.70     [.] SDL_GetWindowFlags
+     0.01%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6ee3
+     0.01%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000054fda
+     0.01%  ps2 gpu          aiem                         [.] ps2::wait_render_work(int)
+     0.01%  ps2 submit       aiem                         [.] alloc::raw_vec::RawVec<T,A>::grow_one
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] select_task_rq_fair
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] __hrtimer_start_range_ns
+     0.00%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x0000000000018530
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] security_file_ioctl
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] xhci_queue_bulk_tx
+     0.00%  wl_cursor_surfa  libSDL3.so.0.4.12            [.] 0x00000000001cd7b1
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] dput
+     0.00%  ps2 gpu          libdbus-1.so.3.38.5          [.] 0x0000000000034bd4
+     0.00%  ps2 submit       libc.so.6                    [.] ioctl
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] amdgpu_gtt_mgr_compatible
+     0.00%  ps2 submit       aiem                         [.] <C as wgpu_hal::dynamic::command::DynCommandEncoder>::set_compute_pipeline
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x0000000000170506
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] _raw_spin_unlock_irqrestore
+     0.00%  ps2 submit       aiem                         [.] wgpu_core::device::global::<impl wgpu_core::global::Global>::command_buffer_drop
+     0.00%  ps2 submit       aiem                         [.] <wgpu_hal::vulkan::Queue as wgpu_hal::Queue>::submit
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] dma_fence_unwrap_first
+     0.00%  ps2 submit       libc.so.6                    [.] 0x0000000000170de0
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] select_task_rq_rt
+     0.00%  ps2 submit       aiem                         [.] wgpu_core::command::CommandEncoder::drain_barriers
+     0.00%  ps2 submit       libc.so.6                    [.] 0x0000000000170c70
+     0.00%  ps2 gpu          libc.so.6                    [.] __vsnprintf_chk
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000c1902
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x00000000000a4477
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000ea73c
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] rpm_resume
+     0.00%  ps2 vu1          aiem                         [.] ps2::gs::queue::Ring::pop(ps2::gs::queue::Header const&)
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x0000000000170e60
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] handle_softirqs
+     0.00%  ps2 gpu          libdbus-1.so.3.38.5          [.] 0x0000000000033db5
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] srso_safe_ret
+     0.00%  ps2 submit       aiem                         [.] <wgpu_core::indirect_validation::draw::DrawResources as core::ops::drop::Drop>::drop
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] ctx_sched_out
+     0.00%  ps2 gpu          libvulkan_radeon.so          [.] 0x00000000001163c0
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000d439c
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x00000000000a7137
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] __kmalloc_cache_noprof
+     0.00%  ps2 gpu          aiem                         [.] ps2::gs::trace::transfer(ps2::gs::State const&, unsigned long)
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000012c410
+     0.00%  ps2 submit       aiem                         [.] wgpu_core::track::buffer::BufferUsageScope::merge_bind_group
+     0.00%  ps2 gpu          libvulkan_radeon.so          [.] 0x00000000001e22b8
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] record_times
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] bpf_lsm_socket_sendmsg
+     0.00%  ps2 submit       aiem                         [.] wgpu_core::device::queue::Queue::write_staging_buffer_impl
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] __schedule
+     0.00%  ps2 submit       libc.so.6                    [.] cfree
+     0.00%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000166d8
+     0.00%  ps2 submit       libc.so.6                    [.] 0x00000000001716c4
+     0.00%  ps2 submit       libc.so.6                    [.] 0x0000000000170e00
+     0.00%  ps2 submit       aiem                         [.] wgpu_core::track::buffer::BufferTracker::set_from_usage_scope
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x000000000001f809
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000be20c
+     0.00%  ps2 vu1          libc.so.6                    [.] 0x0000000000170e13
+     0.00%  ps2 submit       libc.so.6                    [.] 0x00000000001716c9
+     0.00%  ps2 gpu          libSDL3.so.0.4.12            [.] 0x00000000000185a6
+     0.00%  ps2 vu1          aiem                         [.] syscall@plt
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x0000000000024fc0
+     0.00%  ps2 submit       libc.so.6                    [.] 0x000000000005bc90
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x0000000000170e00
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] tracing_mark_write
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] perf_ctx_disable
+     0.00%  ps2 vu1          libc.so.6                    [.] 0x0000000000170bb0
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6f0f
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001e4305
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001e42fc
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] write_marker_to_buffer
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001c7d95
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x0000000000381de9
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] entry_SYSRETQ_unsafe_stack
+     0.00%  ps2 submit       libc.so.6                    [.] 0x0000000000170e6a
+     0.00%  ps2 submit       aiem                         [.] wgpu_core::track::buffer::BufferTracker::set_and_remove_from_usage_scope_sparse
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000ea66e
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] amdgpu_cs_bo_validate
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x00000000000a66e2
+     0.00%  ps2 vu1          libc.so.6                    [.] 0x0000000000170dee
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] run_posix_cpu_timers
+     0.00%  ps2 submit       aiem                         [.] __rustc::__rdl_dealloc
+     0.00%  ps2 submit       aiem                         [.] wgpu_core::track::texture::TextureTracker::set_from_tracker
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000001e44fd
+     0.00%  ps2 vu1          libstdc++.so.6.0.35          [.] std::chrono::_V2::steady_clock::now()
+     0.00%  ps2 submit       aiem                         [.] <gpu_allocator::allocator::free_list_allocator::FreeListAllocator as gpu_allocator::allocator::SubAllocator>::allocate
+     0.00%  ps2 gpu          libvulkan_radeon.so          [.] 0x0000000000114420
+     0.00%  ps2 submit       aiem                         [.] core::ptr::drop_in_place<wgpu_core::track::metadata::ResourceMetadata<alloc::sync::Arc<wgpu_core::resource::Buffer>>>
+     0.00%  ps2 sound        aiem                         [.] ps2sound::SoundPipe::render(short*, unsigned long, double, void (*)(short*, unsigned long))
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x0000000000196180
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000b9208
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] security_socket_recvmsg
+     0.00%  ps2 submit       libc.so.6                    [.] ppoll
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x0000000000345204
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] _raw_spin_lock_irqsave
+     0.00%  ps2 submit       aiem                         [.] core::ptr::drop_in_place<wgpu_core::command::bind::compat::BoundBindGroupLayouts>
+     0.00%  ps2 submit       aiem                         [.] hashbrown::raw::RawTableInner::drop_inner_table
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x00000000000a6780
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] hrtimer_interrupt
+     0.00%  ps2 vu1          libc.so.6                    [.] 0x0000000000170e0e
+     0.00%  ps2 sound        libspa-audioconvert.so       [.] 0x0000000000011b60
+     0.00%  ps2 sound        aiem                         [.] ps2sound::Stretcher::pull(short*, unsigned long, double)
+     0.00%  ps2 sound        libc.so.6                    [.] 0x0000000000170de0
+     0.00%  ps2 sound        libm.so.6                    [.] 0x000000000008fd00
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] pick_task_idle
+     0.00%  ps2 sound        libc.so.6                    [.] pthread_mutex_lock
+     0.00%  ps2 sound        libSDL3.so.0.4.12            [.] 0x000000000018a725
+     0.00%  ps2 sound        libc.so.6                    [.] 0x0000000000170df7
+     0.00%  ps2 sound        libSDL3.so.0.4.12            [.] 0x0000000000024b20
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] ep_send_events
+     0.00%  ps2 sound        libc.so.6                    [.] 0x0000000000170e60
+     0.00%  ps2 sound        libSDL3.so.0.4.12            [.] 0x000000000002d2ac
+     0.00%  ps2 sound        libspa-audioconvert.so       [.] 0x0000000000030a20
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] fdget_pos
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] srso_return_thunk
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] __kmalloc_node_track_caller_noprof
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] kmem_cache_alloc_noprof
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] ep_item_poll.isra.0
+     0.00%  ps2 gpu          libc.so.6                    [.] 0x00000000000a65de
+     0.00%  ps2 emulation    [kernel.kallsyms]            [k] rcu_core
+     0.00%  ps2 submit       libvulkan_radeon.so          [.] 0x00000000000b3edb
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] entry_SYSRETQ_unsafe_stack
+     0.00%  ps2 sound        libSDL3.so.0.4.12            [.] 0x000000000002e449
+     0.00%  ps2 sound        [vdso]                       [.] __vdso_clock_gettime
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] dequeue_task_fair
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] update_cfs_rq_load_avg
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] srso_return_thunk
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] sched_clock_cpu
+     0.00%  wl_cursor_surfa  libc.so.6                    [.] 0x0000000000094084
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] __fput
+     0.00%  ps2 sound        libspa-support.so            [.] 0x0000000000013bd5
+     0.00%  ps2 submit       aiem                         [.] wgpu_hal::vulkan::device::<impl wgpu_hal::Device for wgpu_hal::vulkan::Device>::create_buffer
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] exit_to_user_mode_loop
+     0.00%  wl_cursor_surfa  libc.so.6                    [.] 0x00000000000a748b
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] futex_private_hash_put
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] __smp_call_single_queue
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] __flush_smp_call_function_queue
+     0.00%  ps2 gpu          aiem                         [.] ps2::quick_watchdog()
+     0.00%  ps2 vu1          aiem                         [.] memcpy@plt
+     0.00%  SDLPwAudioPlug   [kernel.kallsyms]            [k] scm_recv_unix
+     0.00%  SDLPwAudioPlug   libc.so.6                    [.] epoll_wait
+     0.00%  ps2 gpu          aiem                         [.] operator delete(void*, unsigned long)@plt
+     0.00%  SDLPwAudioPlug   libspa-support.so            [.] 0x000000000001d569
+     0.00%  ps2 gpu          libwayland-client.so.0.25.0  [.] wl_list_empty
+     0.00%  SDLPwAudioPlug   [kernel.kallsyms]            [k] restore_fpregs_from_fpstate
+     0.00%  ps2 submit       aiem                         [.] wgpu_core::resource::StagingBuffer::new
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] x64_sys_call
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] restore_fpregs_from_fpstate
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] __smp_call_single_queue
+     0.00%  wl_cursor_surfa  libwayland-client.so.0.25.0  [.] wl_display_read_events
+     0.00%  ps2 sound        libspa-audioconvert.so       [.] 0x00000000000318c8
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] __bitmap_and
+     0.00%  libusb           [kernel.kallsyms]            [k] restore_fpregs_from_fpstate
+     0.00%  ps2 watchdog     libc.so.6                    [.] 0x000000000009fff0
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] restore_fpregs_from_fpstate
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] __wake_up_common
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] dequeue_entities
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] futex_hash
+     0.00%  wl_cursor_surfa  libc.so.6                    [.] ppoll
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] __check_object_size
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] restore_fpregs_from_fpstate
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] sched_clock_noinstr
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] sched_clock_noinstr
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  SDLPwAudioPlug   [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  ps2 emulation    [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] perf_ibs_handle_irq
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] sched_clock_noinstr
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] local_clock_noinstr
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] perf_ibs_handle_irq
+     0.00%  SDLPwAudioPlug   [kernel.kallsyms]            [k] calc_timer_values
+     0.00%  SDLPwAudioPlug   [kernel.kallsyms]            [k] perf_ibs_handle_irq
+     0.00%  ps2 emulation    [kernel.kallsyms]            [k] perf_ibs_handle_irq
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] local_clock_noinstr
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] local_clock_noinstr
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] sched_clock_noinstr
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] local_clock_noinstr
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] sched_clock_noinstr
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] calc_timer_values
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] perf_ibs_handle_irq
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] sched_clock_noinstr
+     0.00%  ps2 emulation    [kernel.kallsyms]            [k] local_clock_noinstr
+     0.00%  ps2 gpu          [kernel.kallsyms]            [k] calc_timer_values
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] calc_timer_values
+     0.00%  ps2 submit       [kernel.kallsyms]            [k] perf_ibs_handle_irq
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] calc_timer_values
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] local_clock_noinstr
+     0.00%  SDLPwAudioPlug   [kernel.kallsyms]            [k] perf_ibs_start
+     0.00%  libusb           [kernel.kallsyms]            [k] local_clock_noinstr
+     0.00%  libusb           [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  libusb           [kernel.kallsyms]            [k] sched_clock_noinstr
+     0.00%  ps2 emulation    [kernel.kallsyms]            [k] calc_timer_values
+     0.00%  ps2 sound        [kernel.kallsyms]            [k] calc_timer_values
+     0.00%  ps2 vu1          [kernel.kallsyms]            [k] perf_ibs_handle_irq
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] calc_timer_values
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] perf_event_update_userpage
+     0.00%  ps2 watchdog     [kernel.kallsyms]            [k] perf_ibs_handle_irq
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] local_clock
+     0.00%  wl_cursor_surfa  [kernel.kallsyms]            [k] local_clock_noinstr
 
 
 #

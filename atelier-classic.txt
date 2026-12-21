@@ -1,0 +1,454 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 220  of event 'cpu/cycles/P'
+# Event count (approx.): 4730941380
+#
+# Overhead  Command  Shared Object             Symbol                                                                                                                                                                                                                                                                                                                                                                                                                                                
+# ........  .......  ........................  ......................................................................................................................................................................................................................................................................................................................................................................................................................................................
+#
+    21.18%  ps2 gpu  aiem                      [.] ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
+            |
+            ---ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
+               |          
+               |--12.73%--ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
+               |          ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
+               |          void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
+               |          ps2::gif::render(int, unsigned char const*, unsigned int)
+               |          ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+               |          ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+               |          run_window(std::function<int ()> const&)
+               |          main
+               |          
+               |--2.06%--0x417fffffffffffff
+               |          
+               |--1.35%--0x7fd466e129ff
+               |          
+               |--1.21%--0xfd0055908de5b87f
+               |          
+                --0.51%--0x5590857a218f
+
+     6.16%  ps2 gpu  aiem                      [.] ps2::gs::gpu::(anonymous namespace)::emit_all()
+            |
+            ---ps2::gs::gpu::(anonymous namespace)::emit_all()
+               |          
+               |--4.17%--ps2::gs::gpu::(anonymous namespace)::queue_pre(ps2::gs::gpu::(anonymous namespace)::PreOp const&)
+               |          ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
+               |          ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
+               |          ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
+               |          void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
+               |          ps2::gif::render(int, unsigned char const*, unsigned int)
+               |          ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+               |          ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+               |          run_window(std::function<int ()> const&)
+               |          main
+               |          
+                --0.63%--ps2::gs::gpu::draw(ps2::gs::State const&, ps2::gs::Vertex const*, int)
+                          ps2::gs::write(unsigned int, unsigned long)
+                          void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
+                          ps2::gif::render(int, unsigned char const*, unsigned int)
+                          ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+                          ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+                          run_window(std::function<int ()> const&)
+                          main
+
+     3.55%  ps2 gpu  aiem                      [.] wgpu_core::device::queue::<impl wgpu_core::global::Global>::queue_write_buffer
+            |
+            ---wgpu_core::device::queue::<impl wgpu_core::global::Global>::queue_write_buffer
+
+     2.35%  ps2 gpu  aiem                      [.] std::__detail::_Map_base<unsigned long, std::pair<unsigned long const, unsigned int>, std::allocator<std::pair<unsigned long const, unsigned int> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned long const&)
+            |
+            ---std::__detail::_Map_base<unsigned long, std::pair<unsigned long const, unsigned int>, std::allocator<std::pair<unsigned long const, unsigned int> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](unsigned long const&)
+               |          
+                --1.13%--0x1
+
+     1.58%  ps2 gpu  aiem                      [.] ps2::gif::render(int, unsigned char const*, unsigned int)
+            |
+            ---ps2::gif::render(int, unsigned char const*, unsigned int)
+               |          
+                --0.95%--0x55ffffffff
+
+     1.38%  ps2 gpu  [kernel.kallsyms]         [k] srso_return_thunk
+            |          
+             --0.50%--update_curr
+                       task_tick_fair
+                       sched_tick
+                       update_process_times
+                       tick_nohz_handler
+                       __hrtimer_run_queues
+                       hrtimer_interrupt
+                       __sysvec_apic_timer_interrupt
+                       sysvec_apic_timer_interrupt
+                       asm_sysvec_apic_timer_interrupt
+                       ps2::gif::render(int, unsigned char const*, unsigned int)
+                       ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+                       ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+                       run_window(std::function<int ()> const&)
+                       main
+
+     1.38%  ps2 gpu  aiem                      [.] ps2::gs::write(unsigned int, unsigned long)
+            |
+            ---ps2::gs::write(unsigned int, unsigned long)
+               |          
+               |--0.72%--0x4cae46f8e840ca0b
+               |          
+                --0.66%--0x3ff
+
+     1.33%  ps2 gpu  libc.so.6                 [.] 0x00000000000a643e
+     1.32%  ps2 gpu  aiem                      [.] ps2::gs::queue::Ring::pop(ps2::gs::queue::Header const&)
+            |
+            ---ps2::gs::queue::Ring::pop(ps2::gs::queue::Header const&)
+               0x3ff
+
+     1.19%  ps2 gpu  [kernel.kallsyms]         [k] dget_parent
+            |
+            ---dput.part.0
+               __fsnotify_parent
+               vfs_read
+               ksys_read
+               do_syscall_64
+               entry_SYSCALL_64_after_hwframe
+
+     1.18%  ps2 gpu  libc.so.6                 [.] malloc
+     1.17%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000006e73b
+            |
+            ---do_sys_poll
+               __x64_sys_poll
+               do_syscall_64
+               entry_SYSCALL_64_after_hwframe
+
+     1.12%  ps2 gpu  libc.so.6                 [.] 0x0000000000170e2d
+     1.08%  ps2 gpu  aiem                      [.] ps2::gs::trace::traced(unsigned long)
+            |
+            ---ps2::gs::trace::traced(unsigned long)
+               0xca11
+
+     1.07%  ps2 gpu  [kernel.kallsyms]         [k] drm_syncobj_array_wait_timeout.constprop.0
+            |          
+             --0.66%--ktime_get_mono_fast_ns
+                       amdgpu_drm_ioctl
+                       __x64_sys_ioctl
+                       do_syscall_64
+                       entry_SYSCALL_64_after_hwframe
+
+     1.07%  ps2 gpu  libstdc++.so.6.0.35       [.] operator new(unsigned long)
+            |
+            ---operator new(unsigned long)
+
+     1.01%  ps2 gpu  aiem                      [.] ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+            |
+            ---ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+               |          
+                --0.59%--0x6
+
+     0.98%  ps2 gpu  aiem                      [.] ps2::gs::gpu::tiles::(anonymous namespace)::Builder::add(unsigned int const*, unsigned int, unsigned int)
+            |
+            ---ps2::gs::gpu::tiles::(anonymous namespace)::Builder::add(unsigned int const*, unsigned int, unsigned int)
+               ps2::gs::gpu::tiles::build_now(unsigned int const*, unsigned int, unsigned int* (*)(void*, unsigned long), void*)
+               ps2::gs::gpu::(anonymous namespace)::emit_all()
+
+     0.93%  ps2 gpu  aiem                      [.] ps2::gs::queue::Ring::peek(ps2::gs::queue::Header&, unsigned char const*&)
+            |
+            ---ps2::gs::queue::Ring::peek(ps2::gs::queue::Header&, unsigned char const*&)
+
+     0.91%  ps2 gpu  aiem                      [.] ps2::gs::gpu::image_begin(ps2::gs::State const&)
+            |
+            ---ps2::gs::gpu::image_begin(ps2::gs::State const&)
+
+     0.88%  ps2 gpu  aiem                      [.] ps2::gs::gpu::tiles::(anonymous namespace)::Builder::finish(unsigned int* (*)(void*, unsigned long), void*)
+            |
+            ---ps2::gs::gpu::tiles::(anonymous namespace)::Builder::finish(unsigned int* (*)(void*, unsigned long), void*)
+               ps2::gs::gpu::tiles::build_now(unsigned int const*, unsigned int, unsigned int* (*)(void*, unsigned long), void*)
+               ps2::gs::gpu::(anonymous namespace)::emit_all()
+               ps2::gs::gpu::present(ps2::gs::gpu::DisplaySource const&)
+               ps2::gs::present(ps2::gs::DisplayRegs const&)
+               std::_Function_handler<void (ps2::gs::DisplayRegs const&), ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)::$_0>::_M_invoke(std::_Any_data const&, ps2::gs::DisplayRegs const&)
+               ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+               ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+               run_window(std::function<int ()> const&)
+               main
+
+     0.87%  ps2 gpu  libc.so.6                 [.] 0x00000000000a7188
+     0.86%  ps2 gpu  libc.so.6                 [.] pthread_rwlock_unlock
+     0.85%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000007d136
+            |
+            ---0x7fd46687d136
+
+     0.83%  ps2 gpu  [vdso]                    [.] __vdso_clock_gettime
+            |
+            ---__vdso_clock_gettime
+
+     0.83%  ps2 gpu  [kernel.kallsyms]         [k] update_curr
+     0.82%  ps2 gpu  aiem                      [.] run_window(std::function<int ()> const&)
+            |
+            ---run_window(std::function<int ()> const&)
+               |          
+                --0.82%--0x3d08ff
+
+     0.80%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x0000000000018f3f
+            |
+            ---0x7fd466818f3f
+               0x7fd46681857a
+               0x7fd466818f7d
+               0x7fd4674c8782
+               (anonymous namespace)::poll()
+               run_window(std::function<int ()> const&)
+               main
+
+     0.77%  ps2 gpu  aiem                      [.] ps2::gs::gpu::(anonymous namespace)::submit(WGPUTextureViewImpl*)
+            |
+            ---ps2::gs::gpu::(anonymous namespace)::submit(WGPUTextureViewImpl*)
+
+     0.75%  ps2 gpu  aiem                      [.] void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
+            |
+            ---void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
+
+     0.74%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000022c5ac
+            |
+            ---0x7fd466a2c5ac
+
+     0.73%  ps2 gpu  [kernel.kallsyms]         [k] perf_adjust_freq_unthr_context
+            |
+            ---perf_ibs_stop
+               perf_adjust_freq_unthr_events
+               perf_adjust_freq_unthr_context
+               perf_event_task_tick
+               sched_tick
+               update_process_times
+               tick_nohz_handler
+               __hrtimer_run_queues
+               hrtimer_interrupt
+               __sysvec_apic_timer_interrupt
+               sysvec_apic_timer_interrupt
+               asm_sysvec_apic_timer_interrupt
+               ps2::gs::gpu::(anonymous namespace)::fmt_words(unsigned int, unsigned int, unsigned int, unsigned int*)
+               ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
+               ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
+               ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
+               void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
+               ps2::gif::render(int, unsigned char const*, unsigned int)
+               ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+               ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+               run_window(std::function<int ()> const&)
+               main
+
+     0.73%  ps2 gpu  libc.so.6                 [.] 0x00000000000a6451
+     0.72%  ps2 gpu  libc.so.6                 [.] 0x00000000000a6394
+     0.71%  ps2 gpu  libSDL2-2.0.so.0.3200.70  [.] 0x0000000000014480
+            |
+            ---0x7fd4674b7480
+
+     0.71%  ps2 gpu  libc.so.6                 [.] 0x0000000000170c70
+     0.70%  ps2 gpu  libc.so.6                 [.] 0x0000000000170511
+     0.70%  ps2 gpu  [kernel.kallsyms]         [k] __kmalloc_noprof
+            |
+            ---memset_orig
+               __kmalloc_noprof
+               drm_syncobj_array_find
+               drm_syncobj_query_ioctl
+               drm_ioctl_kernel
+               drm_ioctl
+               amdgpu_drm_ioctl
+               __x64_sys_ioctl
+               do_syscall_64
+               entry_SYSCALL_64_after_hwframe
+
+     0.66%  ps2 gpu  libc.so.6                 [.] 0x0000000000170631
+     0.65%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000001668b
+            |
+            ---0x7fd46681668b
+               (anonymous namespace)::poll()
+               run_window(std::function<int ()> const&)
+               main
+
+     0.65%  ps2 gpu  libc.so.6                 [.] 0x00000000000a6380
+     0.64%  ps2 gpu  libc.so.6                 [.] 0x00000000000a66e0
+     0.63%  ps2 gpu  libc.so.6                 [.] cfree
+     0.62%  ps2 gpu  libc.so.6                 [.] 0x00000000000a5872
+     0.62%  ps2 gpu  aiem                      [.] ps2::gs::trace::frame_start(unsigned long)
+            |
+            ---ps2::gs::trace::frame_start(unsigned long)
+
+     0.61%  ps2 gpu  [kernel.kallsyms]         [k] __mod_memcg_state
+            |
+            ---__account_obj_stock
+               __memcg_slab_post_alloc_hook
+               kmem_cache_alloc_lru_noprof
+               __d_alloc
+               d_alloc_pseudo
+               alloc_file_pseudo
+               anon_inode_getfile
+               sync_file_alloc
+               sync_file_create
+               drm_syncobj_handle_to_fd_ioctl
+               drm_ioctl_kernel
+               drm_ioctl
+               amdgpu_drm_ioctl
+               __x64_sys_ioctl
+               do_syscall_64
+               entry_SYSCALL_64_after_hwframe
+
+     0.61%  ps2 gpu  libm.so.6                 [.] llroundf32x
+            |
+            ---llroundf32x
+               0x7fd46681855c
+               0x7fd46687d282
+               (anonymous namespace)::stick(_SDL_GameController*, SDL_GameControllerAxis, SDL_GameControllerAxis, unsigned char&, unsigned char&)
+               (anonymous namespace)::poll()
+               run_window(std::function<int ()> const&)
+               main
+
+     0.59%  ps2 gpu  libc.so.6                 [.] 0x00000000000a6718
+     0.59%  ps2 gpu  [kernel.kallsyms]         [k] perf_ibs_start
+            |
+            ---perf_ibs_start
+               perf_adjust_freq_unthr_events
+               perf_adjust_freq_unthr_context
+               perf_event_task_tick
+               sched_tick
+               update_process_times
+               tick_nohz_handler
+               __hrtimer_run_queues
+               hrtimer_interrupt
+               __sysvec_apic_timer_interrupt
+               sysvec_apic_timer_interrupt
+               asm_sysvec_apic_timer_interrupt
+               0x7fd4442d3c4b
+               wgpu_hal::vulkan::command::<impl wgpu_hal::CommandEncoder for wgpu_hal::vulkan::CommandEncoder>::begin_encoding
+               wgpu_core::device::queue::Queue::write_staging_buffer_impl
+               wgpu_core::device::queue::Queue::write_buffer
+               wgpu_core::device::queue::<impl wgpu_core::global::Global>::queue_write_buffer
+               wgpuQueueWriteBuffer
+               ps2::gs::gpu::(anonymous namespace)::wt::write(WGPUQueueImpl*, WGPUBufferImpl*, unsigned long, void const*, unsigned long)
+               ps2::gs::gpu::(anonymous namespace)::cache_insert(unsigned long, unsigned char const*, unsigned long, unsigned int&)
+               ps2::gs::gpu::(anonymous namespace)::queue_upload(unsigned char const*, unsigned long, unsigned int)
+               ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
+               ps2::gs::(anonymous namespace)::feed_image(unsigned char const*, unsigned long)
+               void ps2::gif::(anonymous namespace)::walk<ps2::gif::(anonymous namespace)::GsSink>(ps2::gif::(anonymous namespace)::Path&, unsigned char const*, unsigned int, ps2::gif::(anonymous namespace)::GsSink&)
+               ps2::gif::render(int, unsigned char const*, unsigned int)
+               ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+               ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+               run_window(std::function<int ()> const&)
+               main
+
+     0.58%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000007b0d0
+            |
+            ---0x7fd46687b0d0
+
+     0.57%  ps2 gpu  aiem                      [.] ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
+            |
+            ---ps2::gs::gpu::image_data(unsigned char const*, unsigned long)
+               0xca11
+
+     0.57%  ps2 gpu  aiem                      [.] ps2::gs::gpu::draw(ps2::gs::State const&, ps2::gs::Vertex const*, int)
+            |
+            ---ps2::gs::gpu::draw(ps2::gs::State const&, ps2::gs::Vertex const*, int)
+
+     0.55%  ps2 gpu  libc.so.6                 [.] 0x00000000000a7123
+     0.55%  ps2 gpu  aiem                      [.] ps2::gs::gpu::(anonymous namespace)::wt::write(WGPUQueueImpl*, WGPUBufferImpl*, unsigned long, void const*, unsigned long)
+            |
+            ---ps2::gs::gpu::(anonymous namespace)::wt::write(WGPUQueueImpl*, WGPUBufferImpl*, unsigned long, void const*, unsigned long)
+
+     0.54%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000007d4a0
+            |
+            ---0x7fd46687d4a0
+
+     0.54%  ps2 gpu  libc.so.6                 [.] 0x00000000000a65cc
+     0.53%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x0000000000016486
+            |
+            ---0x7fd466816486
+               0x7fd466818f51
+               0x7fd4674c8782
+               (anonymous namespace)::poll()
+               run_window(std::function<int ()> const&)
+               main
+
+     0.53%  ps2 gpu  aiem                      [.] alloc::sync::Arc<T,A>::drop_slow
+            |
+            ---alloc::sync::Arc<T,A>::drop_slow
+               alloc::sync::Arc<T,A>::drop_slow
+               wgpuComputePassEncoderRelease
+               ps2::gs::gpu::(anonymous namespace)::submit(WGPUTextureViewImpl*)
+               ps2::gs::gpu::present(ps2::gs::gpu::DisplaySource const&)
+               ps2::gs::present(ps2::gs::DisplayRegs const&)
+               std::_Function_handler<void (ps2::gs::DisplayRegs const&), ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)::$_0>::_M_invoke(std::_Any_data const&, ps2::gs::DisplayRegs const&)
+               ps2::gs::render_pending(std::function<void (ps2::gs::DisplayRegs const&)> const&, double)
+               ps2::render_pending(bool, std::function<void (unsigned int const*, unsigned int, unsigned int)> const&, std::function<void ()> const&, double)
+               run_window(std::function<int ()> const&)
+               main
+
+     0.52%  ps2 gpu  libc.so.6                 [.] 0x00000000000a717b
+     0.50%  ps2 gpu  [kernel.kallsyms]         [k] poll_freewait
+     0.50%  ps2 gpu  [kernel.kallsyms]         [k] do_vfs_ioctl
+     0.49%  ps2 gpu  [kernel.kallsyms]         [k] __dequeue_entity
+     0.49%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x00000000001c8b05
+     0.49%  ps2 gpu  [kernel.kallsyms]         [k] _copy_to_user
+     0.48%  ps2 gpu  aiem                      [.] ps2::gs::gpu::(anonymous namespace)::finish_image_if_done()
+     0.48%  ps2 gpu  [kernel.kallsyms]         [k] do_syscall_64
+     0.48%  ps2 gpu  libc.so.6                 [.] 0x0000000000170cd0
+     0.48%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000005540d
+     0.47%  ps2 gpu  [kernel.kallsyms]         [k] do_sys_poll
+     0.47%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x00000000000166aa
+     0.47%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x00000000000185a6
+     0.46%  ps2 gpu  libc.so.6                 [.] pthread_mutex_lock
+     0.46%  ps2 gpu  libc.so.6                 [.] pthread_rwlock_rdlock
+     0.46%  ps2 gpu  libc.so.6                 [.] 0x0000000000170df7
+     0.46%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x00000000000166a8
+     0.45%  ps2 gpu  [kernel.kallsyms]         [k] amdgpu_drm_ioctl
+     0.45%  ps2 gpu  libc.so.6                 [.] 0x00000000000a7137
+     0.45%  ps2 gpu  libc.so.6                 [.] 0x00000000000a66c0
+     0.45%  ps2 gpu  libc.so.6                 [.] 0x00000000000a4458
+     0.44%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000007d218
+     0.44%  ps2 gpu  [kernel.kallsyms]         [k] srso_safe_ret
+     0.44%  ps2 gpu  aiem                      [.] wgpu_hal::vulkan::device::<impl wgpu_hal::vulkan::DeviceShared>::wait_for_fence
+     0.44%  ps2 gpu  libstdc++.so.6.0.35       [.] std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const
+     0.43%  ps2 gpu  libvulkan_radeon.so       [.] 0x00000000000b2c30
+     0.43%  ps2 gpu  libc.so.6                 [.] 0x000000000009403c
+     0.42%  ps2 gpu  aiem                      [.] ps2::gs::gpu::hw::enabled()
+     0.42%  ps2 gpu  libc.so.6                 [.] 0x00000000000a4540
+     0.41%  ps2 gpu  [kernel.kallsyms]         [k] update_se
+     0.41%  ps2 gpu  aiem                      [.] ps2::gs::(anonymous namespace)::trip::serve_all()
+     0.41%  ps2 gpu  aiem                      [.] ps2::gs::(anonymous namespace)::trace_display()
+     0.41%  ps2 gpu  libdbus-1.so.3.38.5       [.] 0x000000000001ba40
+     0.40%  ps2 gpu  libc.so.6                 [.] 0x00000000000a7155
+     0.40%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x0000000000017e5a
+     0.39%  ps2 gpu  libc.so.6                 [.] 0x0000000000170e0e
+     0.39%  ps2 gpu  libc.so.6                 [.] 0x0000000000170d7e
+     0.39%  ps2 gpu  aiem                      [.] ps2::gs::gpu::(anonymous namespace)::fmt_words(unsigned int, unsigned int, unsigned int, unsigned int*)
+     0.39%  ps2 gpu  aiem                      [.] ps2::gs::gpu::(anonymous namespace)::cache_insert(unsigned long, unsigned char const*, unsigned long, unsigned int&)::$_0::operator()() const
+     0.39%  ps2 gpu  libdbus-1.so.3.38.5       [.] 0x000000000001656c
+     0.39%  ps2 gpu  [kernel.kallsyms]         [k] sock_poll
+     0.39%  ps2 gpu  libc.so.6                 [.] 0x0000000000170de0
+     0.38%  ps2 gpu  libc.so.6                 [.] 0x00000000000a58f4
+     0.37%  ps2 gpu  [kernel.kallsyms]         [k] entry_SYSRETQ_unsafe_stack
+     0.37%  ps2 gpu  libc.so.6                 [.] 0x00000000000a69d2
+     0.37%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x000000000007cd20
+     0.36%  ps2 gpu  libc.so.6                 [.] 0x00000000000a7169
+     0.35%  ps2 gpu  [kernel.kallsyms]         [k] fput
+     0.34%  ps2 gpu  aiem                      [.] wgpu_core::present::<impl wgpu_core::global::Global>::surface_get_current_texture
+     0.34%  ps2 gpu  [kernel.kallsyms]         [k] psi_account_irqtime
+     0.33%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x00000000000e63f0
+     0.31%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x0000000000077c00
+     0.04%  ps2 gpu  libc.so.6                 [.] 0x0000000000170e05
+     0.03%  ps2 gpu  libc.so.6                 [.] 0x00000000000a66e8
+     0.02%  ps2 gpu  [kernel.kallsyms]         [k] clockevents_program_event
+     0.02%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x0000000000054fda
+     0.01%  ps2 gpu  libc.so.6                 [.] 0x00000000000a66d3
+     0.01%  ps2 gpu  libSDL2-2.0.so.0.3200.70  [.] SDL_PollEvent
+     0.00%  ps2 gpu  aiem                      [.] ps2::gs::queue::Ring::wait_for_work(int)
+     0.00%  ps2 gpu  libSDL3.so.0.4.12         [.] 0x00000000000505fc
+     0.00%  ps2 gpu  [kernel.kallsyms]         [k] raw_spin_rq_lock_nested.constprop.0
+     0.00%  ps2 gpu  [kernel.kallsyms]         [k] nbcon_get_default_prio
+     0.00%  ps2 gpu  [kernel.kallsyms]         [k] restore_fpregs_from_fpstate
+     0.00%  ps2 gpu  [kernel.kallsyms]         [k] perf_event_update_userpage
+     0.00%  ps2 gpu  [kernel.kallsyms]         [k] sched_clock_noinstr
+     0.00%  ps2 gpu  [kernel.kallsyms]         [k] calc_timer_values
+     0.00%  ps2 gpu  [kernel.kallsyms]         [k] perf_ibs_handle_irq
+     0.00%  ps2 gpu  [kernel.kallsyms]         [k] local_clock_noinstr
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zero3k Launcher</title>
+  
+  <!-- Inline PWA Manifest so Chrome lets you "Install App" -->
+  <link rel="manifest" href='data:application/manifest+json,{"name":"R&V 3.0","short_name":"R&V3.0","start_url":".","display":"standalone","background_color":"#121212","theme_color":"#121212"}'>
+  
+  <style>
+    body { font-family: system-ui, sans-serif; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; margin: 0; background: #121212; color: #eee; text-align: center; padding: 20px; }
+    button { margin-top: 20px; padding: 10px 20px; font-size: 16px; border: none; border-radius: 6px; background: #3b82f6; color: white; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <p id="status">Checking network...</p>
+  <button id="testBtn" style="display:none;" onclick="route()">Test Redirect Now</button>
+
+  <script>
+    const LOCAL_URL = "https://zero3k-local.privatedns.org:777/index.htm";
+    const REMOTE_URL = "https://zero3k.privatedns.org:777/index.htm";
+    const TIMEOUT_MS = 1200;
+
+    async function route() {
+      document.getElementById("status").textContent = "Checking network...";
+      document.getElementById("testBtn").style.display = "none";
+
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), TIMEOUT_MS);
+
+      try {
+        await fetch(LOCAL_URL, { mode: "no-cors", cache: "no-store", signal: controller.signal });
+        clearTimeout(timeoutId);
+        document.getElementById("status").textContent = "Home Wi-Fi detected. Redirecting...";
+        window.location.replace(LOCAL_URL);
+      } catch (err) {
+        document.getElementById("status").textContent = "Remote network detected. Redirecting...";
+        window.location.replace(REMOTE_URL);
+      }
+    }
+
+    // Pause auto-redirect if "?setup" is in the URL
+    if (window.location.search.includes("setup")) {
+      document.getElementById("status").innerHTML = "Setup Mode Active.<br><br>Tap your browser menu (⋮) and select <b>Add to Home screen</b> or <b>Install app</b> now.";
+      document.getElementById("testBtn").style.display = "inline-block";
+    } else {
+      route();
+    }
+  </script>
+</body>
+</html>
